@@ -1888,9 +1888,17 @@
             "IsAvailable": false
           },
           {
+            "MarketName": "بيض السمان 12 بيضة",
+            "SizeName": "12 بيضة",
+            "Price": 170,
+            "Unit": "عبوة 12 بيضة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "مستحقات توصيل البيض",
             "SizeName": "مستحقات توصيل الصنف",
-            "Price": 20,
+            "Price": 0,
             "Unit": "سلة مشتريات من البيض فقط",
             "ImagePath": "",
             "IsAvailable": true
