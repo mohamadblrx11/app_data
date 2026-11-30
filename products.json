@@ -1898,7 +1898,7 @@
           {
             "MarketName": "مستحقات توصيل البيض",
             "SizeName": "مستحقات توصيل الصنف",
-            "Price": 0,
+            "Price": 50,
             "Unit": "سلة مشتريات من البيض فقط",
             "ImagePath": "",
             "IsAvailable": true
