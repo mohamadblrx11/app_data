@@ -2958,10 +2958,10 @@
           {
             "MarketName": "ميزان",
             "SizeName": "حمراء",
-            "Price": 375,
+            "Price": 340,
             "Unit": "كلغ",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": true
           },
           {
             "MarketName": "",
