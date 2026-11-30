@@ -2818,12 +2818,12 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "جمبو",
+            "MarketName": "طماطم 400غ جمبو",
             "SizeName": "400 غ",
-            "Price": 0,
+            "Price": 190,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": true
           },
           {
             "MarketName": "عزوز",
