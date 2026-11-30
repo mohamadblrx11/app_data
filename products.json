@@ -6384,6 +6384,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طاولات حلاقة وتجميل",
+        "Description": "للاطلاع على الصور والفيديوهات بشكل أوضح زوروا صفحة البورصة متاجر ومكاتب وشركات ذكية",
+        "Variations": [
+          {
+            "MarketName": "طاولة حلاقة وتجميل 008",
+            "SizeName": "طاولة حلاقة 03 أبواب",
+            "Price": 28200,
+            "Unit": "طاولة",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639316428667607409.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
