@@ -2271,11 +2271,11 @@
           },
           {
             "MarketName": "النسر Aigle",
-            "SizeName": "500غ",
-            "Price": 0,
+            "SizeName": "قطعة",
+            "Price": 370,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": true
           },
           {
             "MarketName": "صاف",
