@@ -3792,6 +3792,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شكولاطة للطلي 350غ أوبتيلا",
+        "Description": "شكولاطة طلي",
+        "Variations": [
+          {
+            "MarketName": "شكولاطة للطلي 350غ أوبتيلا",
+            "SizeName": "علبة 350غ",
+            "Price": 500,
+            "Unit": "علبة 350غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
