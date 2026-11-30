@@ -6322,6 +6322,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خزانة بابين 001",
+        "Description": "للاطلاع على الصور والفيديوهات بشكل أوضح زوروا صفحة البورصة متاجر ومكاتب وشركات ذكية",
+        "Variations": [
+          {
+            "MarketName": "خزانة بابين 001",
+            "SizeName": "خزانة",
+            "Price": 41500,
+            "Unit": "خزانة",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639316405327936608.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
