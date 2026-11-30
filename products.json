@@ -2850,12 +2850,12 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "جمبو",
+            "MarketName": "طماطم 800غ جمبو",
             "SizeName": "800 غ",
-            "Price": 0,
-            "Unit": "عبوة",
+            "Price": 315,
+            "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": true
           }
         ]
       },
