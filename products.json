@@ -3736,6 +3736,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون مسحوق 750غ ازيس ليمون",
+        "Description": "لغسل الملابس باليدين",
+        "Variations": [
+          {
+            "MarketName": "صابون مسحوق 750غ ازيس ليمون",
+            "SizeName": "750غ",
+            "Price": 240,
+            "Unit": "كيس 750غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
