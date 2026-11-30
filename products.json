@@ -3722,6 +3722,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون مسحوق 300غ ازيس مارساي",
+        "Description": "غسل الملابس باليدين",
+        "Variations": [
+          {
+            "MarketName": "صابون مسحوق 300غ ازيس مارساي",
+            "SizeName": "300غ",
+            "Price": 100,
+            "Unit": "كيس 300غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
