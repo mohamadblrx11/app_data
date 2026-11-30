@@ -6398,6 +6398,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طاولات حلاقة وتجميل",
+        "Description": "للاطلاع على الصور والفيديوهات بشكل أوضح زوروا صفحة البورصة متاجر ومكاتب وشركات ذكية",
+        "Variations": [
+          {
+            "MarketName": "طاولة حلاقة وتجميل 008",
+            "SizeName": "طاولة حلاقة وتجميل بابين",
+            "Price": 19700,
+            "Unit": "طاولة",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639316434831015013.webp",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "طاولة حلاقة وتجميل 008",
+            "SizeName": "طاولة حلاقة وتجميل بابين",
+            "Price": 19700,
+            "Unit": "طاولة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
