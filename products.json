@@ -3778,6 +3778,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حليب مجفف بوذرة 500غ ميلغرو",
+        "Description": "علبة 500غ",
+        "Variations": [
+          {
+            "MarketName": "حليب مجفف بوذرة 500غ ميلغرو",
+            "SizeName": "علبة 500غ",
+            "Price": 520,
+            "Unit": "علبة 500غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
