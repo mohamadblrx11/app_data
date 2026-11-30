@@ -2574,6 +2574,14 @@
             "Unit": "علبة 24",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "فرماج نابولي 400غ",
+            "SizeName": "400غ",
+            "Price": 195,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
