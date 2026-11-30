@@ -3820,6 +3820,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين",
+        "Description": "استعمال واحد",
+        "Variations": [
+          {
+            "MarketName": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين",
+            "SizeName": "وحدة",
+            "Price": 160,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
