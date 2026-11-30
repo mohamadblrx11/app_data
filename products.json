@@ -3806,6 +3806,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شكولاطة مسحوق بوذرة 300غ تويسكو",
+        "Description": "عبوة 300غ",
+        "Variations": [
+          {
+            "MarketName": "شكولاطة مسحوق بوذرة 300غ تويسكو",
+            "SizeName": "عبوة 300غ",
+            "Price": 260,
+            "Unit": "عبوة 300غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
