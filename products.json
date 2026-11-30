@@ -3764,6 +3764,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سائل غسول الأواني 3.1ل تست",
+        "Description": "دلو 3.1ل",
+        "Variations": [
+          {
+            "MarketName": "سائل غسول أواني 3.1ل تست",
+            "SizeName": "دلو 3.1ل",
+            "Price": 670,
+            "Unit": "دلو 3.1ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
