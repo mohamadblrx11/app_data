@@ -6532,6 +6532,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طاولة متعددة الاستعمالات",
+        "Description": "بابين و5رفوف ودرج",
+        "Variations": [
+          {
+            "MarketName": "010",
+            "SizeName": "",
+            "Price": 23800,
+            "Unit": "وحدة واحدة",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317371776122570.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
