@@ -6622,6 +6622,14 @@
             "Unit": "صالة أكل",
             "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317387945292033.webp",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "طاولة 06 كراسي",
+            "SizeName": "016",
+            "Price": 19500,
+            "Unit": "صالة أكل",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317391620103022.webp",
+            "IsAvailable": true
           }
         ]
       }
