@@ -1775,6 +1775,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عكري حلو",
+        "Description": "وزنة 50غ",
+        "Variations": [
+          {
+            "MarketName": "50غ",
+            "SizeName": "",
+            "Price": 50,
+            "Unit": "وزنة 50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
