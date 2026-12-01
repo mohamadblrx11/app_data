@@ -6524,11 +6524,11 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "طاولة حلاقة وتجميل 008",
-            "SizeName": "طاولة حلاقة وتجميل بابين",
-            "Price": 19700,
+            "MarketName": "طاولة حلاقة وتجميل ثلاث أبواب 009",
+            "SizeName": "طاولة حلاقة وتجميل 03 أبواب",
+            "Price": 27000,
             "Unit": "طاولة",
-            "ImagePath": "",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317369339047199.webp",
             "IsAvailable": true
           }
         ]
