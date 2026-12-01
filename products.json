@@ -1803,6 +1803,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قرفة مرحية",
+        "Description": "وزنة 50غ",
+        "Variations": [
+          {
+            "MarketName": "50غ",
+            "SizeName": "",
+            "Price": 75,
+            "Unit": "وزنة 50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
