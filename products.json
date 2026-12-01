@@ -5613,8 +5613,8 @@
         "Description": "المنشور 04 على فيسبوك: البورصة متاجر ومكاتب وشركات ذكية",
         "Variations": [
           {
-            "MarketName": "اختيار أول",
-            "SizeName": "ميزان",
+            "MarketName": "(كغ)",
+            "SizeName": "اختيار أول",
             "Price": 120,
             "Unit": "كغ",
             "ImagePath": "",
