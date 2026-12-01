@@ -6574,6 +6574,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كانيي فوتاي واحد 013",
+        "Description": "الفوتاي فقط",
+        "Variations": [
+          {
+            "MarketName": "013",
+            "SizeName": "",
+            "Price": 18800,
+            "Unit": "كنايي فوتاي",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317380280520323.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
