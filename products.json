@@ -1733,6 +1733,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "توابل الدجاج",
+        "Description": "جودة",
+        "Variations": [
+          {
+            "MarketName": "وزنة 50غ",
+            "SizeName": "",
+            "Price": 75,
+            "Unit": "50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
