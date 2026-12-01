@@ -6546,6 +6546,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كانبيات",
+        "Description": "أسرة خشبية",
+        "Variations": [
+          {
+            "MarketName": "011",
+            "SizeName": "",
+            "Price": 9800,
+            "Unit": "سرير",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317373887266009.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
