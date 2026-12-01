@@ -6560,6 +6560,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أسرة نوم فردية",
+        "Description": "012",
+        "Variations": [
+          {
+            "MarketName": "012",
+            "SizeName": "",
+            "Price": 13800,
+            "Unit": "سرير",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317376722548182.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
