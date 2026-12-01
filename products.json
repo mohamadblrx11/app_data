@@ -1831,6 +1831,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كركم مرحي",
+        "Description": "وزنة 50غ",
+        "Variations": [
+          {
+            "MarketName": "(100غ)",
+            "SizeName": "",
+            "Price": 130,
+            "Unit": "وزنة 100غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
