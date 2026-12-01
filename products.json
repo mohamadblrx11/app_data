@@ -1719,6 +1719,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "رأس الحانوت",
+        "Description": "خدمة الدار",
+        "Variations": [
+          {
+            "MarketName": "نصف رطل",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "250غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
