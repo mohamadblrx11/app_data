@@ -1747,6 +1747,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فلفل لكحل",
+        "Description": "خدمة الدار",
+        "Variations": [
+          {
+            "MarketName": "50غ",
+            "SizeName": "",
+            "Price": 130,
+            "Unit": "50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
