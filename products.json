@@ -6588,6 +6588,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طاولة أرضية للصالات",
+        "Description": "013",
+        "Variations": [
+          {
+            "MarketName": "013",
+            "SizeName": "",
+            "Price": 8500,
+            "Unit": "طاولة أرضية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "013",
+            "SizeName": "",
+            "Price": 8500,
+            "Unit": "طاولة أرضية",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317381880808826.webp",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
