@@ -6614,6 +6614,14 @@
             "Unit": "صالة أكل",
             "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317385497153534.webp",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "طاولة 04كراسي",
+            "SizeName": "015",
+            "Price": 31000,
+            "Unit": "صالة أكل",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639317387945292033.webp",
+            "IsAvailable": true
           }
         ]
       }
