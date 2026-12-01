@@ -1789,6 +1789,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كمون",
+        "Description": "وزنة 50غ",
+        "Variations": [
+          {
+            "MarketName": "كمون",
+            "SizeName": "",
+            "Price": 50,
+            "Unit": "وزنة 50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
