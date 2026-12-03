@@ -3200,7 +3200,7 @@
       },
       {
         "Name": "عجائن",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
+        "Description": "رطل",
         "Variations": [
           {
             "MarketName": "مقرون - النخلة",
@@ -3221,7 +3221,7 @@
           {
             "MarketName": "شوربة شعيرات سفينة",
             "SizeName": "500غ",
-            "Price": 85,
+            "Price": 75,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
@@ -3245,7 +3245,7 @@
           {
             "MarketName": "مقرون عمور 500غ",
             "SizeName": "مقرون عمور 500غ",
-            "Price": 85,
+            "Price": 75,
             "Unit": "عبوة 500غ",
             "ImagePath": "",
             "IsAvailable": true
@@ -3253,7 +3253,7 @@
           {
             "MarketName": "سباقيتي عمور 500غ",
             "SizeName": "سباقيتي 500غ عمور",
-            "Price": 85,
+            "Price": 75,
             "Unit": "عبوة 500غ",
             "ImagePath": "",
             "IsAvailable": true
@@ -3277,7 +3277,7 @@
           {
             "MarketName": "شوربة شعيرات 500غ سفينة",
             "SizeName": "شوربة شعيرات 500غ سفينة",
-            "Price": 85,
+            "Price": 75,
             "Unit": "عبوة 500غ",
             "ImagePath": "",
             "IsAvailable": true
@@ -3285,7 +3285,7 @@
           {
             "MarketName": "تليتلي 500غ سفينة",
             "SizeName": "تليتلي 500غ سفينة",
-            "Price": 85,
+            "Price": 75,
             "Unit": "عبوة 500غ",
             "ImagePath": "",
             "IsAvailable": true
