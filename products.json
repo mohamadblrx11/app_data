@@ -2663,20 +2663,22 @@
             "IsAvailable": false
           },
           {
-            "MarketName": "شازي",
-            "SizeName": "32 قطعة",
-            "Price": 0,
+            "MarketName": "سوبلي",
+            "SizeName": "24 قطعة",
+            "Price": 195,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
-            "MarketName": "تارتينو",
-            "SizeName": "32 قطعة",
-            "Price": 0,
+            "MarketName": "بربر",
+            "SizeName": "24 قطعة",
+            "Price": 275,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "موندور",
