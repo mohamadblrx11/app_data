@@ -3977,6 +3977,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون 750غ ازيس",
+        "Description": "صابون مسحوق بوذرة 750غ ازيس",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "750غ",
+            "Price": 245,
+            "Unit": "كيس",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
