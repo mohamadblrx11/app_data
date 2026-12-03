@@ -2002,8 +2002,7 @@
             "Price": 530,
             "Unit": "بلاكة",
             "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300061939348822.png",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "بلدي (عرب)",
