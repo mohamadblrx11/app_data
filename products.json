@@ -1845,6 +1845,21 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زبيب",
+        "Description": "وزنة 100غ",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "100غ",
+            "Price": 0,
+            "Unit": "وزنة 100غ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
