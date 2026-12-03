@@ -2942,7 +2942,7 @@
       },
       {
         "Name": "طماطم مصبرة (معلبة)",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
+        "Description": "رطل",
         "Variations": [
           {
             "MarketName": "الحارة",
@@ -2996,6 +2996,14 @@
             "MarketName": "طماطم 800غ جمبو",
             "SizeName": "800 غ",
             "Price": 315,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "عمور",
+            "SizeName": "400غ",
+            "Price": 175,
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
