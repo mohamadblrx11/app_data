@@ -2125,10 +2125,11 @@
           {
             "MarketName": "عام",
             "SizeName": "500غ",
-            "Price": 42.5,
+            "Price": 0,
             "Unit": "500غ",
             "ImagePath": "",
-            "IsAvailable": false
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "سيفيتال",
@@ -2136,7 +2137,8 @@
             "Price": 95,
             "Unit": "كغ معلب",
             "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297375846429303.png",
-            "IsAvailable": false
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
