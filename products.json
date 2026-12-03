@@ -2668,8 +2668,7 @@
             "Price": 195,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "بربر",
@@ -2677,8 +2676,7 @@
             "Price": 275,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "موندور",
