@@ -6906,6 +6906,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عدس",
+        "Description": "كيس 25 كلغ",
+        "Variations": [
+          {
+            "MarketName": "كيس 25 كلغ",
+            "SizeName": "",
+            "Price": 5375,
+            "Unit": "كيس 25 كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
