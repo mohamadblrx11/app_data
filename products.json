@@ -6948,6 +6948,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جلبانة مكسرة",
+        "Description": "كيس 5 كلغ",
+        "Variations": [
+          {
+            "MarketName": "كيس 5 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس 5 كلغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
