@@ -6807,6 +6807,21 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زيت المائدة",
+        "Description": "فاردو/دلو",
+        "Variations": [
+          {
+            "MarketName": "إيليو",
+            "SizeName": "لتر",
+            "Price": 123,
+            "Unit": "فاردو 10 قارورات",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   }
