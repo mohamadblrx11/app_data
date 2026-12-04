@@ -6934,6 +6934,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حمص",
+        "Description": "كيس 5 كلغ",
+        "Variations": [
+          {
+            "MarketName": "كيس 5 كلغ",
+            "SizeName": "",
+            "Price": 2025,
+            "Unit": "كيس 5 كلغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
