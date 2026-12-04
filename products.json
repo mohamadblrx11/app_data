@@ -6838,12 +6838,12 @@
         ]
       },
       {
-        "Name": "مقرون",
+        "Name": "مقرون سفينة",
         "Description": "كرطونة",
         "Variations": [
           {
             "MarketName": "كرطونة",
-            "SizeName": "سفينة",
+            "SizeName": "",
             "Price": 1460,
             "Unit": "كرطونة 20 عبوة",
             "ImagePath": "",
