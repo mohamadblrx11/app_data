@@ -6892,6 +6892,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "محمصة سفينة",
+        "Description": "كرطونة",
+        "Variations": [
+          {
+            "MarketName": "كرطونة",
+            "SizeName": "",
+            "Price": 1460,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
