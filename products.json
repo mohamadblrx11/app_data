@@ -6976,6 +6976,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أرز أبيض",
+        "Description": "5 كغ ومن أجل كيس 25 كلغ اكتب 5 بالكمية",
+        "Variations": [
+          {
+            "MarketName": "5 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "5 كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
