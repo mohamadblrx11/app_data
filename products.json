@@ -6909,13 +6909,13 @@
       },
       {
         "Name": "عدس",
-        "Description": "كيس 25 كلغ",
+        "Description": "كيس 5 كلغ",
         "Variations": [
           {
-            "MarketName": "كيس 25 كلغ",
+            "MarketName": "كيس 5 كلغ",
             "SizeName": "",
-            "Price": 5375,
-            "Unit": "كيس 25 كغ",
+            "Price": 1075,
+            "Unit": "كيس 5 كغ",
             "ImagePath": "",
             "IsAvailable": true
           }
