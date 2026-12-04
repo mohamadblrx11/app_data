@@ -6850,6 +6850,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سباقيتي سفينة",
+        "Description": "كرطونة",
+        "Variations": [
+          {
+            "MarketName": "كرطونة",
+            "SizeName": "",
+            "Price": 1550,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
