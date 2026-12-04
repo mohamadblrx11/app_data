@@ -6822,6 +6822,20 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "فرينة",
+        "Description": "فاردوا/كيس",
+        "Variations": [
+          {
+            "MarketName": "سفينة",
+            "SizeName": "كغ",
+            "Price": 620,
+            "Unit": "فاردو 10 عبوة كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
