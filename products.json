@@ -6836,6 +6836,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عجائن",
+        "Description": "كرطونة",
+        "Variations": [
+          {
+            "MarketName": "سفينة",
+            "SizeName": "مقرون 500غ",
+            "Price": 1460,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
