@@ -6793,6 +6793,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر",
+        "Description": "فاردو",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "كغ",
+            "Price": 890,
+            "Unit": "فاردو",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
