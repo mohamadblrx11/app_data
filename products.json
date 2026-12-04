@@ -6779,6 +6779,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ملح",
+        "Description": "فاردو",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "فاردو",
+            "Price": 450,
+            "Unit": "فاردو 15 كلغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
