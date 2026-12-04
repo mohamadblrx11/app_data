@@ -6751,6 +6751,21 @@
   {
     "CategoryName": "غرداية 24سا جملة",
     "Icon": "\uD83C\uDF10\uD83E\uDEC6",
-    "Items": []
+    "Items": [
+      {
+        "Name": "مستحقات التوصيل والتحصيل",
+        "Description": "الخدمة محددة ب 50 كلم من مركز الولاية خلال 36 ساعة",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "التوصيل",
+            "Price": 1500,
+            "Unit": "شحنة واحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
+      }
+    ]
   }
 ]
