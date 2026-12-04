@@ -6962,6 +6962,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أرز مفور",
+        "Description": "5 كلغ من أحل كيس 25 كلغ اكتب 5 بالكمية",
+        "Variations": [
+          {
+            "MarketName": "5 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "5 كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
