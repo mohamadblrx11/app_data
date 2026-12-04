@@ -6920,6 +6920,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "لوبيا",
+        "Description": "كيس 5 كلغ",
+        "Variations": [
+          {
+            "MarketName": "كيس 5 كلغ",
+            "SizeName": "",
+            "Price": 1840,
+            "Unit": "كيس 5كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
