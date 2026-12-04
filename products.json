@@ -6848,6 +6848,38 @@
             "Unit": "كرطونة 20 عبوة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "سفينة",
+            "SizeName": "محمصة 500غ",
+            "Price": 1460,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سفينة",
+            "SizeName": "تليتلي 500غ",
+            "Price": 1460,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سفينة",
+            "SizeName": "شوربة شعيرات 500غ",
+            "Price": 1460,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سفينة",
+            "SizeName": "سباقيتي 500غ",
+            "Price": 1550,
+            "Unit": "كرطونة 20 عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       }
