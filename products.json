@@ -6765,6 +6765,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بيض",
+        "Description": "حزمة 5 بلايك",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "حزمة 5 بلايك",
+            "Price": 2575,
+            "Unit": "حزمة 5 بلايك",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
