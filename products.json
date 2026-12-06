@@ -4953,8 +4953,7 @@
             "Price": 535,
             "Unit": "وحدة 30 بيضة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
