@@ -2090,6 +2090,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "توابل الدجاج",
+        "Description": "وزنة 50غ",
+        "Variations": [
+          {
+            "MarketName": "وزنة 50غ",
+            "SizeName": "",
+            "Price": 75,
+            "Unit": "50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
