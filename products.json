@@ -7372,6 +7372,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بيض",
+        "Description": "بلاكة",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "بلاكة",
+            "Price": 490,
+            "Unit": "بلاكة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
