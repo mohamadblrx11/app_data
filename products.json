@@ -1937,14 +1937,14 @@
         ]
       },
       {
-        "Name": "رأس الحانوت",
-        "Description": "نصف رطل",
+        "Name": "زيت الحبة السوداء الحبشية",
+        "Description": "0.5 ل",
         "Variations": [
           {
-            "MarketName": "نصف رطل",
-            "SizeName": "",
-            "Price": 250,
-            "Unit": "250غ",
+            "MarketName": "",
+            "SizeName": "0.5 ل",
+            "Price": 650,
+            "Unit": "0.5ل",
             "ImagePath": "",
             "IsAvailable": true
           }
