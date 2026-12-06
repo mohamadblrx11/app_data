@@ -1951,14 +1951,14 @@
         ]
       },
       {
-        "Name": "توابل الدجاج",
-        "Description": "وزنة 50غ",
+        "Name": "زيت الضرو",
+        "Description": "100 ملل",
         "Variations": [
           {
-            "MarketName": "وزنة 50غ",
+            "MarketName": "100 ملل",
             "SizeName": "",
-            "Price": 75,
-            "Unit": "50غ",
+            "Price": 450,
+            "Unit": "100 ملل",
             "ImagePath": "",
             "IsAvailable": true
           }
