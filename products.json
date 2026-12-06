@@ -2104,6 +2104,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فلفل لكحل مرحي",
+        "Description": "وزنة 50غ",
+        "Variations": [
+          {
+            "MarketName": "وزنة 50غ",
+            "SizeName": "",
+            "Price": 130,
+            "Unit": "50غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
