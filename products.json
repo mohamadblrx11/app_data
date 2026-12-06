@@ -5277,11 +5277,10 @@
           {
             "MarketName": "سكالوب دجاج",
             "SizeName": "رطل",
-            "Price": 0,
+            "Price": 480,
             "Unit": "500غ",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
