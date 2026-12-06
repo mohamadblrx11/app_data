@@ -7378,9 +7378,17 @@
         "Description": "بلاكة",
         "Variations": [
           {
-            "MarketName": "",
-            "SizeName": "بلاكة",
+            "MarketName": "بلاكة",
+            "SizeName": "أحمر",
             "Price": 490,
+            "Unit": "بلاكة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "بلاكة",
+            "SizeName": "أبيض",
+            "Price": 500,
             "Unit": "بلاكة",
             "ImagePath": "",
             "IsAvailable": true
