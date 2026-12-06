@@ -5805,7 +5805,8 @@
             "Price": 0,
             "Unit": "عبوة 250ع",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
