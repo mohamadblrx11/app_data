@@ -1694,21 +1694,21 @@
       },
       {
         "Name": "زيت الزيتون الحر الصافي الخالص",
-        "Description": "قنينة لتر",
+        "Description": "قنينة نصف لتر أو لتر",
         "Variations": [
           {
             "MarketName": "",
-            "SizeName": "لتر",
-            "Price": 1280,
-            "Unit": "قنينة",
+            "SizeName": "نصف لتر",
+            "Price": 650,
+            "Unit": "قنينة 0.5ل",
             "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639291428368738609.png",
             "IsAvailable": true
           },
           {
-            "MarketName": "زيت زيتون حر",
-            "SizeName": "1L",
+            "MarketName": "",
+            "SizeName": "1ل",
             "Price": 1280,
-            "Unit": "قنينة",
+            "Unit": "قارورة لتر",
             "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639291428368738609.png",
             "IsAvailable": true
           }
