@@ -5546,11 +5546,10 @@
           {
             "MarketName": "لحم نعجة",
             "SizeName": "نصف رطل",
-            "Price": 0,
+            "Price": 500,
             "Unit": "250غ/ميزان",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
