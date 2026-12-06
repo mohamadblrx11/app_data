@@ -7264,6 +7264,21 @@
   {
     "CategoryName": "دجاج كما تريد",
     "Icon": "\uD83C\uDF57\uD83D\uDC14",
-    "Items": []
+    "Items": [
+      {
+        "Name": "التوصيل وشروط الطلب",
+        "Description": "أضفها للسلة ليصلك المطلوب لباب الدار بولاية غرداية",
+        "Variations": [
+          {
+            "MarketName": "الطلب",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
+      }
+    ]
   }
 ]
