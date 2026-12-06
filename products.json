@@ -7344,6 +7344,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دجاج ماندي (للعشاء فقط)",
+        "Description": "ربع دجاجة ومن أجل دجاجة كاملة حدد 4 بالكميات",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "المطلوب",
+            "Price": 400,
+            "Unit": "ربع دجاجة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
