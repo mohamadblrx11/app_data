@@ -1901,6 +1901,22 @@
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "عكبر سائل 30 ملل",
+            "Price": 1500,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "50غ",
+            "SizeName": "كريمة خليط عسل وزيت زيتون وزيت حبة سوداء وزيت الضرو",
+            "Price": 550,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
