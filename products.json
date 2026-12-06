@@ -7330,6 +7330,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دجاج ميناما",
+        "Description": "ربع دجاجة ومن أجل دجاجة كاملة اكتب 4 بالكمية",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "المطلوب",
+            "Price": 400,
+            "Unit": "ربع دجاجة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
