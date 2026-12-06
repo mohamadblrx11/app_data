@@ -1776,8 +1776,80 @@
           },
           {
             "MarketName": "",
-            "SizeName": "1",
-            "Price": 0,
+            "SizeName": "جزر بري 250غ",
+            "Price": 1200,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "جرجير 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "حرمل 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "كاليتوس 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "كصبر 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "صفصفة 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "شوكي 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "مرار",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "متعدد الأزهار 250غ",
+            "Price": 980,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "",
+            "SizeName": "ربيعي 250غ",
+            "Price": 980,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
