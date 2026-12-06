@@ -1693,9 +1693,17 @@
         ]
       },
       {
-        "Name": "زيت الزيتون حر",
-        "Description": "زيت زيتون حر 1 ل",
+        "Name": "زيت الزيتون الحر الصافي الخالص",
+        "Description": "قنينة لتر",
         "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "لتر",
+            "Price": 1280,
+            "Unit": "قنينة",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639291428368738609.png",
+            "IsAvailable": true
+          },
           {
             "MarketName": "زيت زيتون حر",
             "SizeName": "1L",
