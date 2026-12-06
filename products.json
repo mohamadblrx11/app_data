@@ -7358,6 +7358,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دجاج نيئ",
+        "Description": "رطل ومن أجل دجاجة كاملة اكتب 4 فما فوق بالكمية",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "المطلوب",
+            "Price": 185,
+            "Unit": "500غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
