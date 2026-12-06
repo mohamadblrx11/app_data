@@ -7316,6 +7316,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دجاج مشوي",
+        "Description": "ربع دجاجة ومن أجل دجاجة كاملة حدد 4 بالكمية",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "المطلوب",
+            "Price": 300,
+            "Unit": "ربع دجاجة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
