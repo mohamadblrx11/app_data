@@ -1917,6 +1917,14 @@
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "50غ",
+            "SizeName": "دهن سنام الجمل 100غ",
+            "Price": 780,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
