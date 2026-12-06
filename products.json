@@ -5628,13 +5628,13 @@
         ]
       },
       {
-        "Name": "لحم",
-        "Description": "بقري",
+        "Name": "لحم بقري",
+        "Description": "نصف رطل",
         "Variations": [
           {
             "MarketName": "لحم بقري",
             "SizeName": "نصف رطل",
-            "Price": 1850,
+            "Price": 450,
             "Unit": "250غ/ميزان",
             "ImagePath": "",
             "IsAvailable": true,
