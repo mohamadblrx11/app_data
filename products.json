@@ -7302,6 +7302,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دجاج على الجمر",
+        "Description": "ربع دجاجة ومن أجل دجاجة كاملة اكتب 4 بالكمية",
+        "Variations": [
+          {
+            "MarketName": "",
+            "SizeName": "المطلوب",
+            "Price": 300,
+            "Unit": "ربع دجاجة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   }
