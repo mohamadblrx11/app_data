@@ -5200,12 +5200,12 @@
         ]
       },
       {
-        "Name": "كشير",
-        "Description": "عادي",
+        "Name": "كشير عادي",
+        "Description": "رطل",
         "Variations": [
           {
-            "MarketName": "كاشير عادي عام",
-            "SizeName": "رطل",
+            "MarketName": "رطل",
+            "SizeName": "",
             "Price": 200,
             "Unit": "500 غ",
             "ImagePath": "",
