@@ -5228,12 +5228,12 @@
         ]
       },
       {
-        "Name": "كاشير",
-        "Description": "باتي فرماج",
+        "Name": "كاشير باتي فرماج",
+        "Description": "رطل",
         "Variations": [
           {
-            "MarketName": "كشير باتي فرماج",
-            "SizeName": "رطل",
+            "MarketName": "رطل",
+            "SizeName": "",
             "Price": 200,
             "Unit": "500غ",
             "ImagePath": "",
