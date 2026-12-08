@@ -6975,15 +6975,15 @@
         "Description": "المنشورات على فيسبوك: عقاركم",
         "Variations": [
           {
-            "MarketName": "",
-            "SizeName": "محلات",
-            "Price": 0,
-            "Unit": "",
+            "MarketName": "محلات",
+            "SizeName": "محلات تجارية بمساحة تفوق 18 متر مربع بالمنطقة العلمية طريق المطار غرداية",
+            "Price": 15000,
+            "Unit": "شهريا/للمحل",
             "ImagePath": "",
             "IsAvailable": true
           },
           {
-            "MarketName": "",
+            "MarketName": "مسكن ثلاث غرف جديد بالمشتلة",
             "SizeName": "سكنات",
             "Price": 0,
             "Unit": "",
