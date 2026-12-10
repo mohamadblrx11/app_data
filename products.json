@@ -7291,6 +7291,21 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "الدشيشة",
+        "Description": "الوحدة 5 كلغ",
+        "Variations": [
+          {
+            "MarketName": "دشيشة 5 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "الوحدة 5 كلغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
