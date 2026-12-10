@@ -7258,6 +7258,30 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "الفول / الفويلة / الفول المقشر",
+        "Description": "5 كلغ",
+        "Variations": [
+          {
+            "MarketName": "فول",
+            "SizeName": "5 كلغ",
+            "Price": 0,
+            "Unit": "وحدة 5 كلغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "فويلة 5 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة 5 كلغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
