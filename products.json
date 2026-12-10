@@ -7264,8 +7264,8 @@
         "Description": "5 كلغ",
         "Variations": [
           {
-            "MarketName": "فول",
-            "SizeName": "5 كلغ",
+            "MarketName": "فول 5 كلغ",
+            "SizeName": "",
             "Price": 0,
             "Unit": "وحدة 5 كلغ",
             "ImagePath": "",
@@ -7274,6 +7274,15 @@
           },
           {
             "MarketName": "فويلة 5 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة 5 كلغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "فول مقشر 5 كلغ",
             "SizeName": "",
             "Price": 0,
             "Unit": "وحدة 5 كلغ",
