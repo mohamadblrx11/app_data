@@ -7293,14 +7293,23 @@
         ]
       },
       {
-        "Name": "الدشيشة",
-        "Description": "الوحدة 5 كلغ",
+        "Name": "الطعام (الكسكسي) / الدشيشة",
+        "Description": "الوحدة 10 كلغ",
         "Variations": [
           {
-            "MarketName": "دشيشة 5 كلغ",
+            "MarketName": "دشيشة 10 كلغ",
             "SizeName": "",
             "Price": 0,
-            "Unit": "الوحدة 5 كلغ",
+            "Unit": "الوحدة 10 كلغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "دشيشة 10 كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "الوحدة 10 كلغ",
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
