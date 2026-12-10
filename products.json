@@ -7096,8 +7096,8 @@
         "Description": "فاردوا/كيس",
         "Variations": [
           {
-            "MarketName": "سفينة",
-            "SizeName": "كغ",
+            "MarketName": "سفينة فاردو 10 كغ",
+            "SizeName": "",
             "Price": 620,
             "Unit": "فاردو 10 عبوة كغ",
             "ImagePath": "",
