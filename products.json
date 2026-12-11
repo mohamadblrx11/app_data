@@ -10144,6 +10144,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جافيل ناصح (قارورة)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "جافيل ناصح (قارورة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
