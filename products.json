@@ -8784,6 +8784,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بيمو",
+        "Description": "1",
+        "Variations": [
+          {
+            "MarketName": "1",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
