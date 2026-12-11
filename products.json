@@ -10116,6 +10116,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صانيبو الأمير (دلو)",
+        "Description": "اختر الذوق",
+        "Variations": [
+          {
+            "MarketName": "صانيبو الأمير دلو (اكتب 02 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
