@@ -9962,6 +9962,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ملطف جو",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "ملطف",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
