@@ -7049,14 +7049,14 @@
         ]
       },
       {
-        "Name": "ملح",
-        "Description": "فاردو",
+        "Name": "أكياس صغيرة (رزمة)",
+        "Description": "رزمة (حزمة)",
         "Variations": [
           {
-            "MarketName": "",
-            "SizeName": "فاردو",
-            "Price": 450,
-            "Unit": "فاردو 15 كلغ",
+            "MarketName": "أكياس صغيرة (رزمة)",
+            "SizeName": "رزمة / حزمة",
+            "Price": 0,
+            "Unit": "رزمة / حزمة",
             "ImagePath": "",
             "IsAvailable": true
           }
