@@ -11024,6 +11024,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "رامي 2ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "رامي 2ل كوكتيل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
