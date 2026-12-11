@@ -8350,6 +8350,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خميرة خبر 125غ صاف",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "خميرة خبز 125غ صاف",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
