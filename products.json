@@ -11094,6 +11094,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أمازون 33 سل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "أمازون 33 سل برتقال",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
