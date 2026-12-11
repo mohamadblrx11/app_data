@@ -9022,6 +9022,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية الروضة شوكو علبة 2.5كلغ",
+        "Description": "اكتب 01 ومضاعفاته بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شامية الروضة شوكو 2.5كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 01 ومضاعفاته بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
