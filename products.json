@@ -9162,6 +9162,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شكولاطة صغيرة (وحدة)",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شكولاطة صغيرة (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
