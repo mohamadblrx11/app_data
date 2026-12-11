@@ -9524,11 +9524,27 @@
         ]
       },
       {
-        "Name": "شمبوان",
+        "Name": "شمبوان / جال دوش",
         "Description": "اخترع النوع",
         "Variations": [
           {
             "MarketName": "شمبوان 2 في 1 فينوس (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "شمبوان 3 في 1 فينوس (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "جال دوش ديرماد (اكتب 12 ومضاعفاتها بالكمية)",
             "SizeName": "",
             "Price": 0,
             "Unit": "عبوة",
