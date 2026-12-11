@@ -7846,6 +7846,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سمن 500غ المرجان",
+        "Description": "اكتب 06 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "سمن 500غ المرجان",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
