@@ -9948,6 +9948,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مبيد",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مبيد",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
