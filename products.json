@@ -8938,6 +8938,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية الفراشة علبة 80غ",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شامية الفراشة علبة 80غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
