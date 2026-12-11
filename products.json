@@ -8294,6 +8294,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خميرة القاطو نوارة كيس صغير",
+        "Description": "اكتب 100 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "خميرة قاطو نوارة كيس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 100 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
