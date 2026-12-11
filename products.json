@@ -7190,14 +7190,14 @@
         ]
       },
       {
-        "Name": "لوبيا",
-        "Description": "كيس 5 كلغ",
+        "Name": "سكر (كغ)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "كيس 5 كلغ",
+            "MarketName": "سكر كغ معلب",
             "SizeName": "",
             "Price": 1840,
-            "Unit": "كيس 5كغ",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
