@@ -8308,6 +8308,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر فاني نوارة كيس صغير",
+        "Description": "اكتب 100 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "سكر فاني الوردة الذهبية كيس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 100 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
