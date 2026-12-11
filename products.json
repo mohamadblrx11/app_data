@@ -8672,6 +8672,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مادلين 8 حنان",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مادلين 8 حنان",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
