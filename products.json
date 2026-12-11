@@ -10088,6 +10088,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صانيبو الأمير (قاروة عادية)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "صانيبو الأمير (قارورة عادية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
