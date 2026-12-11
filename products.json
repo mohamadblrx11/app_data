@@ -7762,6 +7762,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء الورد الأنوار",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "ماء الورد الأنوار",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
