@@ -10102,6 +10102,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صانيبو الأمير (قارورة ممتازة)",
+        "Description": "اختر الذوق",
+        "Variations": [
+          {
+            "MarketName": "صانيبو الأمير (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة ممتازة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
