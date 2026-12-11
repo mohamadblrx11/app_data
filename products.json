@@ -10940,6 +10940,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شريعة 33 سل أورنجينا",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شريعة 33 سل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
