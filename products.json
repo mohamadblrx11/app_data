@@ -10590,6 +10590,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء معدني 1.5ل",
+        "Description": "اختر النوع",
+        "Variations": [
+          {
+            "MarketName": "سلسبيل 1.5ل (اكتب 06 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
