@@ -9008,6 +9008,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية الروضة فستق علبة 2.5كلغ",
+        "Description": "اكتب 01 ومضاعفاته بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شامية الروضة علبة 2.5كلغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 01 ومضاعفاته بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
