@@ -8828,14 +8828,14 @@
         ]
       },
       {
-        "Name": "بيمو",
-        "Description": "1",
+        "Name": "دايلي 1ل",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "دايلي 1ل",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
