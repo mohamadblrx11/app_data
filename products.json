@@ -7378,14 +7378,22 @@
         ]
       },
       {
-        "Name": "واحد",
-        "Description": "1",
+        "Name": "أرز (كل الأنواع المتوفرة)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "أرز مفور ميزان (كغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "أرز أبيض ميزان (كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
