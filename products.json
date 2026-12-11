@@ -7888,6 +7888,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "تونة طماطم فتات (علبة)",
+        "Description": "اكتب 03 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "تونة طماطم فتات (علبة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
