@@ -7077,17 +7077,16 @@
         ]
       },
       {
-        "Name": "زيت المائدة",
-        "Description": "فاردو/دلو",
+        "Name": "أكياس كبيرة 10 كلغ (رزمة)",
+        "Description": "رزمة/حزمة",
         "Variations": [
           {
-            "MarketName": "إيليو",
+            "MarketName": "أكياس كبيرة 10 كلغ (رزمة)",
             "SizeName": "لتر",
-            "Price": 1230,
-            "Unit": "فاردو 10 قارورات",
+            "Price": 0,
+            "Unit": "رزمة / حزمة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
