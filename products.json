@@ -10060,6 +10060,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء مقطر",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "ماء مقطر",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
