@@ -9504,6 +9504,22 @@
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "شفرات استعمال واحد بيك صفراء (اكتب 5 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "شفرات مزدوجة استعمال واحد بيك خضراء (اكتب 5 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       }
