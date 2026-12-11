@@ -9906,6 +9906,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قداحة شخصية (وحدة)",
+        "Description": "اكتب 50 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قداحة شخصية (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قداحة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
