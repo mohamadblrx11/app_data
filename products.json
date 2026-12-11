@@ -11052,6 +11052,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ساقى 1.5ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "ساقى 1.5 برتقال",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
