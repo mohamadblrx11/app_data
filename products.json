@@ -10604,6 +10604,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء معدني 5ل",
+        "Description": "حدد النوع",
+        "Variations": [
+          {
+            "MarketName": "أيريس 5ل (اكتب 02 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 02 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
