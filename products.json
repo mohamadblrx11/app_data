@@ -10004,6 +10004,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "لماع",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "لماع",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قلرورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
