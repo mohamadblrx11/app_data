@@ -9536,6 +9536,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون بشرة",
+        "Description": "اختر النوع",
+        "Variations": [
+          {
+            "MarketName": "صابون عادي (اكتب 06 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
