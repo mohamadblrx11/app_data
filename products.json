@@ -9092,6 +9092,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شيبس صغير",
+        "Description": "اكتب 80 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شيبس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
