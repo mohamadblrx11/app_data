@@ -9190,6 +9190,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "العلك (وحدة)",
+        "Description": "اكتب 1 ومضاعفاته بالكمية",
+        "Variations": [
+          {
+            "MarketName": "العلك (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 01 ومضاعفاته بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
