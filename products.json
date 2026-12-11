@@ -7147,14 +7147,14 @@
         ]
       },
       {
-        "Name": "تليتلي سفينة",
-        "Description": "كرطونة",
+        "Name": "كؤوس بلاستيك (رزمة)",
+        "Description": "رزمة",
         "Variations": [
           {
-            "MarketName": "كرطونة",
+            "MarketName": "كؤوس بلاستيك (رزمة)",
             "SizeName": "",
-            "Price": 1460,
-            "Unit": "كرطونة 20 عبوة",
+            "Price": 0,
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
