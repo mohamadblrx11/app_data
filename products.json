@@ -9394,6 +9394,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق شفاف",
+        "Description": "اختر النوع والطول",
+        "Variations": [
+          {
+            "MarketName": "ورق شفاف 10م وفاء (اكتب 10 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "10 م",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
