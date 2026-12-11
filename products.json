@@ -8814,14 +8814,14 @@
         ]
       },
       {
-        "Name": "بيمو",
-        "Description": "1",
+        "Name": "دايلي 20 سل",
+        "Description": "اكتب 30 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "دايلي 20 سل",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 30 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
