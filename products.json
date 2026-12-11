@@ -9564,6 +9564,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مشط دائري (وحدة)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مشط دائري (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
