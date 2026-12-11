@@ -9920,6 +9920,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قداحة شخصية عجلة (وحدة)",
+        "Description": "اكتب 50 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قداحة شخصية عجلة (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قداحة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
