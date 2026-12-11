@@ -8630,6 +8630,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرماج 32 بربر",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فرماج 32 بربر",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
