@@ -8910,6 +8910,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فلون كريمة شوكو",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فلون كريمة شوكو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
