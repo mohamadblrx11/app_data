@@ -8420,6 +8420,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خميرة خبز 500غ فيفا",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "خميرة خبز 500غ فيفا",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
