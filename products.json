@@ -8140,6 +8140,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قهوة 250غ بوخاري",
+        "Description": "اكتب 04 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قهوة 250غ بوخاري",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 04 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
