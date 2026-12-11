@@ -7392,11 +7392,11 @@
         ]
       },
       {
-        "Name": "واحد",
-        "Description": "1",
+        "Name": "الفول / الفويلة / الفول المقشر",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "فول",
             "SizeName": "",
             "Price": 0,
             "Unit": "",
