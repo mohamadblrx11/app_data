@@ -7162,14 +7162,14 @@
         ]
       },
       {
-        "Name": "محمصة سفينة",
-        "Description": "كرطونة",
+        "Name": "بيض",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "كرطونة",
+            "MarketName": "أحمر بلاكة",
             "SizeName": "",
             "Price": 1460,
-            "Unit": "كرطونة 20 عبوة",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
