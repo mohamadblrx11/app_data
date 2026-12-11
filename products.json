@@ -7119,14 +7119,14 @@
         ]
       },
       {
-        "Name": "سباقيتي سفينة",
-        "Description": "كرطونة",
+        "Name": "أكياس قمامة قابلة للغلق (رزمة)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "كرطونة",
+            "MarketName": "أكياس قمامة قابلة للغلق (رزمة)",
             "SizeName": "",
-            "Price": 1550,
-            "Unit": "كرطونة 20 عبوة",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
