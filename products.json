@@ -8952,6 +8952,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية العلبة الزرقاء الصغيرة",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شامية العلبة الزرقاء الصغيرة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
