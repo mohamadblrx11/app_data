@@ -9268,6 +9268,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كاوكاو سبسب (كلغ)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "كاوكاو سبسب (كلغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
