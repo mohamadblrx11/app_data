@@ -7091,14 +7091,14 @@
         ]
       },
       {
-        "Name": "فرينة / سميد",
-        "Description": "فاردوا/كيس",
+        "Name": "أكياس مهملات (وحدة)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "سفينة فاردو 10 كغ",
+            "MarketName": "أكياس قمامة (كيس)",
             "SizeName": "",
-            "Price": 620,
-            "Unit": "فاردو 10 عبوة كغ",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
