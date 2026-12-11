@@ -10172,6 +10172,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون سائل للغسالة",
+        "Description": "اختر النوع والحجم والعطر",
+        "Variations": [
+          {
+            "MarketName": "لايف 10ل خزامة (اكتب 02 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "دلو 10ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
