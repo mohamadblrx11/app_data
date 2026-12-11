@@ -7594,6 +7594,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طماطم كينقتوم 800غ",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "طماطم كينقتوم 800غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
