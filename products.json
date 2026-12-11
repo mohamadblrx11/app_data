@@ -9592,6 +9592,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مزيل عرق",
+        "Description": "اختر النوع",
+        "Variations": [
+          {
+            "MarketName": "مزيل عرق رجالي عادي بعطر البحر (اكتب 06 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
