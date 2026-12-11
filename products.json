@@ -10870,6 +10870,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زعيم 1ل",
+        "Description": "حدد للذوق",
+        "Variations": [
+          {
+            "MarketName": "زعيم 1ل كولا",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
