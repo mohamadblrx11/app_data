@@ -7213,7 +7213,8 @@
             "Price": 2025,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "إيليو (لتران)",
@@ -7221,7 +7222,8 @@
             "Price": 0,
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "إيليو (5ل)",
@@ -7229,7 +7231,8 @@
             "Price": 0,
             "Unit": "اكتب 05 ومضاعفاتها بالكمية",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
