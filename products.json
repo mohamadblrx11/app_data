@@ -7063,14 +7063,14 @@
         ]
       },
       {
-        "Name": "سكر",
-        "Description": "فاردو",
+        "Name": "أكياس كبيرة (رزمة)",
+        "Description": "رزمة (حزمة)",
         "Variations": [
           {
-            "MarketName": "",
+            "MarketName": "أكياس متوسطة 5كغ (رزمة)",
             "SizeName": "كغ",
-            "Price": 890,
-            "Unit": "فاردو",
+            "Price": 0,
+            "Unit": "رزمة (حزمة)",
             "ImagePath": "",
             "IsAvailable": true
           }
