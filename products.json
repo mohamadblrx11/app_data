@@ -9826,6 +9826,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كان بيبي 04",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "كان بيبي 04",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة 8 حفاظة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
