@@ -10368,6 +10368,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرطوار صغير (وحدة)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فرطوار صغير (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
