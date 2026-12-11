@@ -9466,14 +9466,14 @@
         ]
       },
       {
-        "Name": "مناديل شخصية (علبة)",
-        "Description": "",
+        "Name": "لانجات (علبة)",
+        "Description": "اختر النوع والحجم",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "لانجات علبة (اكتب 12 ومضاعفاتها بالكمية)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
