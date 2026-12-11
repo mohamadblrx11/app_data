@@ -9670,6 +9670,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صبيغة الشعر",
+        "Description": "اختر النوع والرقم",
+        "Variations": [
+          {
+            "MarketName": "أندريا 07 (اكتب 02 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
