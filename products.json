@@ -7972,6 +7972,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شاي 250غ فردوس1",
+        "Description": "اكتب 4 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شاي 250غ فردوس1",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 04 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
