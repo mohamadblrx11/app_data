@@ -8238,6 +8238,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جمبو دجاح مكعب",
+        "Description": "اكتب 48 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "جمبو دجاج مكعب",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
