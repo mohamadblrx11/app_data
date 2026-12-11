@@ -9868,6 +9868,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "محافظ حفظات أطفال",
+        "Description": "اختر النوع والحجم",
+        "Variations": [
+          {
+            "MarketName": "كان بيبي 3-40 حفاظة (اكتب 04 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
