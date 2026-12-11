@@ -7413,6 +7413,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "واحد",
+        "Description": "1",
+        "Variations": [
+          {
+            "MarketName": "1",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
