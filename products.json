@@ -7350,14 +7350,22 @@
         ]
       },
       {
-        "Name": "واحد",
-        "Description": "1",
+        "Name": "حمص / حمص مرحي (كران)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "حمص ميزان (كغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "حمص مرحي (400غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
