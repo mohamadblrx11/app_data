@@ -9606,6 +9606,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عطر",
+        "Description": "اختر النوع وجنس المستعمل",
+        "Variations": [
+          {
+            "MarketName": "عطر نسائي عادي برائحة البحر",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
