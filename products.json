@@ -10538,6 +10538,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مصباح آل أو دي 12 وات (مصباح)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مصباح آل أو دي 12 وات (مصباح)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
