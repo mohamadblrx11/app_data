@@ -9990,6 +9990,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مكشط",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مكشط",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
