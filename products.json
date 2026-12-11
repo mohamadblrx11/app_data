@@ -10158,6 +10158,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سائل غسول أواني",
+        "Description": "اختر النوع والحجم",
+        "Variations": [
+          {
+            "MarketName": "ازيس بريل قارورة (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة 650 ملل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
