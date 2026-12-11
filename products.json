@@ -7308,14 +7308,14 @@
         ]
       },
       {
-        "Name": "واحد",
-        "Description": "1",
+        "Name": "محمصة (500غ)",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "محمصة سفينة (500غ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
