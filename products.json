@@ -11276,6 +11276,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أميلا",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "أميلا برتقال",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 15 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
