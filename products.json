@@ -11248,6 +11248,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فانتا 1ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "فانتا 1ل تفاح",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
