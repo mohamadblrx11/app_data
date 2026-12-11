@@ -11066,6 +11066,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ساقى 2ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "ساقى 2ل برتقال",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
