@@ -8742,6 +8742,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دايلي جوي 125 ملل (عبوة)",
+        "Description": "اكتب 48 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "دايلي جوي 125ملل (عبوة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
