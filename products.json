@@ -7580,6 +7580,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طماطم كينقتوم 400غ",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "طماطم كينقتوم 400غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
