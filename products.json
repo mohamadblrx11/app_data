@@ -9934,6 +9934,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قداحة مطبخ",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قداحة مطبخ (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قداحة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
