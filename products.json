@@ -7218,14 +7218,14 @@
         ]
       },
       {
-        "Name": "فرينة / سميد",
+        "Name": "فرينة / سميد (كغ)",
         "Description": "اكتب 20 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "كيس 5 كلغ",
+            "MarketName": "فرينة سفينة (كغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "كيس 5 كلغ",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
