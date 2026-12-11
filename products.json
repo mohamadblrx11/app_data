@@ -8098,6 +8098,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قهوة خضراء أرابيكا (كغ)",
+        "Description": "اكتب 05 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قهوة خضراء أرابيكا (كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
