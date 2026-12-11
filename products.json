@@ -10646,6 +10646,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مشروب حيوي تيانتي (قارورة)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مشروب حيوي تيانتي (قارورة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
