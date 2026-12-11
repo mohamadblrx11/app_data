@@ -7260,35 +7260,16 @@
         ]
       },
       {
-        "Name": "الفول / الفويلة / الفول المقشر",
-        "Description": "5 كلغ",
+        "Name": "شوربة شعيرات (500غ)",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "فول 5 كلغ",
+            "MarketName": "شوربة شعيرات سفينة (500غ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "وحدة 5 كلغ",
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
-          },
-          {
-            "MarketName": "فويلة 5 كلغ",
-            "SizeName": "",
-            "Price": 0,
-            "Unit": "وحدة 5 كلغ",
-            "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
-          },
-          {
-            "MarketName": "فول مقشر 5 كلغ",
-            "SizeName": "",
-            "Price": 0,
-            "Unit": "وحدة 5 كلغ",
-            "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
