@@ -10046,6 +10046,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء روح الملح",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "ماء روح الملح",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
