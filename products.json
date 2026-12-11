@@ -7200,6 +7200,22 @@
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "سكر (02 كلغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سكر (05 كلغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
