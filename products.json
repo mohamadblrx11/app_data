@@ -9106,6 +9106,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شيبس متوسط",
+        "Description": "اكتب 48 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شيبس متوسط",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
