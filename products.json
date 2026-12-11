@@ -8112,6 +8112,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قهوة 250غ 1001",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قهوة 250غ 1001",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
