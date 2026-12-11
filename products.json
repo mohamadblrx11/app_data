@@ -8602,6 +8602,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرماج 16 بربر",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فرماج 16 بربر",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
