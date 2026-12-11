@@ -10800,6 +10800,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زعيم 33 سل",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "زعيم 33 سل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
