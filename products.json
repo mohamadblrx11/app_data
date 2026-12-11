@@ -10786,6 +10786,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كانجيا 20 سل",
+        "Description": "اكتب 18 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "كانديا 20 سل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 18 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
