@@ -8882,6 +8882,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فلون نوارة موز",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فلون نوارة موز",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
