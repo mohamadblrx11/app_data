@@ -10982,6 +10982,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شريعة 2ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "شريعة 2ل تفاح",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
