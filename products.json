@@ -10576,6 +10576,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء معدني 0.5 ل",
+        "Description": "اختر النوع",
+        "Variations": [
+          {
+            "MarketName": "منصورة 0.5ل (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
