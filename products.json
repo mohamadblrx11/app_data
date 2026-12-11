@@ -9976,6 +9976,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مكافح الانسداد",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مكافح الانسداد",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
