@@ -9366,6 +9366,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق الطهي",
+        "Description": "اختر النوع والطول",
+        "Variations": [
+          {
+            "MarketName": "ورق طهي وفاء 10م (اكتب 10 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة 10 م",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
