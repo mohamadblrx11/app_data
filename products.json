@@ -9908,14 +9908,22 @@
         ]
       },
       {
-        "Name": "قداحة شخصية (وحدة)",
-        "Description": "اكتب 50 ومضاعفاتها بالكمية",
+        "Name": "أعواد ثقاب (وحدة)",
+        "Description": "اختر الحجم",
         "Variations": [
           {
-            "MarketName": "قداحة شخصية (وحدة)",
+            "MarketName": "علبة أعواد ثقاب صغيرة (اكتب 12 ومضاعفاتها بالكمية)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "قداحة",
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "علبة أعواد ثقاب كبيرة (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
           }
