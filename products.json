@@ -8000,6 +8000,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شاي 250غ القافلة1",
+        "Description": "اكتب 04 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شاي 250غ القافلة1",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 04 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
