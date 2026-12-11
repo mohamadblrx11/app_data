@@ -9282,6 +9282,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كاوكاو مالح (كغ)",
+        "Description": "اكتب 05 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "كاوكاو مالح (كلغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
