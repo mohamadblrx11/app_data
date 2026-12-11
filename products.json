@@ -7958,6 +7958,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شاي ميزان (250غ)",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شاي ميزان (250غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
