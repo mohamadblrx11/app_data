@@ -7902,6 +7902,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "تونة زيت (علبة)",
+        "Description": "اكتب 03 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "تونة زيت (علبة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
