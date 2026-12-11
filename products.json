@@ -8714,6 +8714,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "برينو (عبوة)",
+        "Description": "اكتب 48 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "برينو (عبوة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
