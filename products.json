@@ -9728,6 +9728,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دادا 3",
+        "Description": "اكتب 04 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "دادا 03",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة 00 حافظة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
