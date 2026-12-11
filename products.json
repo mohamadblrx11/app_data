@@ -9204,6 +9204,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "الحلوى (وحدة)",
+        "Description": "اكتب 01 ومضاعفاته بالكمية",
+        "Variations": [
+          {
+            "MarketName": "الحلوى (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 01 ومضاعفاته بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
