@@ -8364,6 +8364,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خميرة خبز 500غ صاف",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "خميرة خبز 500غ صاف",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
