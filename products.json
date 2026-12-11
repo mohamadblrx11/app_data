@@ -7439,13 +7439,21 @@
       },
       {
         "Name": "الطعام (الكسكسي) / الدشيشة",
-        "Description": "بالكمية اكتب 10 ومضاعفاتها",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "دشيشة سعر كغ",
+            "MarketName": "طعام سفينة متوسط (كغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "سعر كغ (اكتب 10 ومضاعفاتها)",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "دشيشة (كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
