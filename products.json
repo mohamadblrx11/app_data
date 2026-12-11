@@ -9408,6 +9408,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مناديل اليدين",
+        "Description": "اختر النوع",
+        "Variations": [
+          {
+            "MarketName": "مناديل اليجين (اكتب 10 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
