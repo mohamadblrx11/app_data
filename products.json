@@ -7734,6 +7734,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خل أبيض الأنوار",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "خل أبيض الأنوار",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
