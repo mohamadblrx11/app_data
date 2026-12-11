@@ -10312,6 +10312,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جاكس عادي (وحدة)",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "جاكس عادي (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
