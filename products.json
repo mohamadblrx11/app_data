@@ -10702,6 +10702,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "رويبة 20 سل",
+        "Description": "اكتب 30 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "رويبة 20 سل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 30 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
