@@ -9692,6 +9692,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أوكسيدن",
+        "Description": "اختر النوع والحجم",
+        "Variations": [
+          {
+            "MarketName": "لوريات حجم 20 (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "لوريات حجم 30 (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
