@@ -7364,14 +7364,22 @@
         ]
       },
       {
-        "Name": "واحد",
-        "Description": "1",
+        "Name": "جلبانة يابسة / مكسرة",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "جلبانة يابسة (كغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "جلبانة مكسرة (كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
