@@ -8196,6 +8196,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ميلغرو 500غ",
+        "Description": "اكتب 04 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "ميلغرو 500غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
