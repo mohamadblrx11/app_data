@@ -7035,14 +7035,14 @@
         ]
       },
       {
-        "Name": "بيض",
-        "Description": "حزمة 5 بلايك",
+        "Name": "أكياس الخبز (رزمة)",
+        "Description": "رزمة (حزمة)",
         "Variations": [
           {
-            "MarketName": "",
+            "MarketName": "أكياس الخبز (رزمة)",
             "SizeName": "حزمة 5 بلايك",
             "Price": 2575,
-            "Unit": "حزمة 5 بلايك",
+            "Unit": "رزمة",
             "ImagePath": "",
             "IsAvailable": true
           }
