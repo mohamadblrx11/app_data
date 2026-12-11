@@ -7415,14 +7415,14 @@
         ]
       },
       {
-        "Name": "واحد",
-        "Description": "1",
+        "Name": "الطعام (الكسكسي) / الدشيشة",
+        "Description": "بالكمية 10 ومضاعفاتها",
         "Variations": [
           {
-            "MarketName": "1",
+            "MarketName": "دشيشة سعر كغ",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "سعر كغ (اكتب 10 ومضاعفاتها)",
             "ImagePath": "",
             "IsAvailable": true
           }
