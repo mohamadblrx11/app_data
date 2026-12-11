@@ -9078,6 +9078,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حلقوم علبة 400غ",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "حلقوم علبة 400غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
