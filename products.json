@@ -10884,6 +10884,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حمود 33 سل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "حمود 33سل سليكتو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
