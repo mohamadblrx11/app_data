@@ -7804,6 +7804,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مرغرين 250غ لابل",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مرغرين 250غ لابل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
