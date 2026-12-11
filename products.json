@@ -10452,6 +10452,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كتاب مصيدة الفأر (وحدة)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "كتاب مصيدة فأر (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
