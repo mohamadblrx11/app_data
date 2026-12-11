@@ -9478,6 +9478,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مناديل شخصية (علبة)",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مناديل شخصية (علبة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
