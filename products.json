@@ -10856,6 +10856,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زعيم 2ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "زعيم 2ل كولا",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
