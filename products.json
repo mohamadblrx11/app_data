@@ -8686,6 +8686,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قاطو تانغو",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "قاطو تانغو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
