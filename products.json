@@ -10912,6 +10912,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حمود 2ل",
+        "Description": "حدد الذوق",
+        "Variations": [
+          {
+            "MarketName": "حمود 2ل سيلكتو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
