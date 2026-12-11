@@ -7636,6 +7636,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مربى المشمش 400غ",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "تلواز 400غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
