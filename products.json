@@ -10510,6 +10510,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بطاريات الساعة الحائطية (ثنائية)",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "بطاريات الساعة الحائطية (ثنائية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
