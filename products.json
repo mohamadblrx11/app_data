@@ -8980,6 +8980,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية شهرزاد علبة 350غ",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "شامية شهرزاد علبة 350غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
