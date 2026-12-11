@@ -9436,6 +9436,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق الحمام",
+        "Description": "اختر النوع والحجم",
+        "Variations": [
+          {
+            "MarketName": "ورق الحمام (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
