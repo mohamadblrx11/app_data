@@ -9648,6 +9648,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مزيل الشعر",
+        "Description": "اختر النوع",
+        "Variations": [
+          {
+            "MarketName": "آل سان (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "الغالية (اكتب 12 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس صغير",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
