@@ -7133,14 +7133,14 @@
         ]
       },
       {
-        "Name": "شوربة شعيرات سفينة",
-        "Description": "كرطونة",
+        "Name": "كؤوس بلاستيك (رزمة)",
+        "Description": "اكتب 05 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "كرطونة",
+            "MarketName": "كؤوس بلاستيك (رزمة)",
             "SizeName": "",
             "Price": 1460,
-            "Unit": "كرطونة 20 عبوة",
+            "Unit": "اكتب 05 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
