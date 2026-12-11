@@ -8434,6 +8434,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مايونيز 300غ",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مايونيز 300غ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
