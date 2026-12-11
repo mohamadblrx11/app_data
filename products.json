@@ -10018,6 +10018,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "نظاف",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "نظاف",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
