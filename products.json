@@ -8616,6 +8616,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرماج 24 بربر",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فرماج 24 بربر",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
