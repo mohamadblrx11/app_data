@@ -8462,6 +8462,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مايونيز 1 كغ",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "مايونيز 1 كغ",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
