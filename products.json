@@ -8700,6 +8700,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بسكويت فطور الصباح",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "بسكويت فطور الصباح",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
