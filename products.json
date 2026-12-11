@@ -7396,10 +7396,10 @@
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "فول",
+            "MarketName": "فول (كغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
