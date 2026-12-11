@@ -8840,6 +8840,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فلون نوارة شوكو",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "فلون نوارة شوكو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
