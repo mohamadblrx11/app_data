@@ -11192,6 +11192,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "كوكا كولا 2ل",
+        "Description": "اكتب 06 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "كوكا كولا 2ل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
