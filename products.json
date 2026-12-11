@@ -10214,6 +10214,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون مسحوق للغسيل 300غ ازيس (عبوة)",
+        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "صابون مسحوق للغسيل 300غ ازيس (عبوة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
