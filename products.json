@@ -10524,6 +10524,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بطاريات سخان المياه (ثنائية)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "بطاريات سخان المياه (ثنائية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
