@@ -7246,14 +7246,14 @@
         ]
       },
       {
-        "Name": "أرز أبيض",
-        "Description": "5 كغ ومن أجل كيس 25 كلغ اكتب 5 بالكمية",
+        "Name": "سباقيتي (500غ)",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "5 كلغ",
+            "MarketName": "سباقيتي سفينة (500غ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "5 كغ",
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
