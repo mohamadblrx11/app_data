@@ -10270,6 +10270,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بونجة جاكس مزدوجة (وحدة)",
+        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "بونجة جاكس مزدوجة (وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
