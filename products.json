@@ -9464,6 +9464,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شفرات حلاقة / حلاقة مؤقتة",
+        "Description": "للتفكير",
+        "Variations": [
+          {
+            "MarketName": "1",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
