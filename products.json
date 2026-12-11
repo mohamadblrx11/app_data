@@ -9676,6 +9676,14 @@
         "Description": "اختر النوع والرقم",
         "Variations": [
           {
+            "MarketName": "لوريات 07 (اكتب 02 ومضاعفاتها بالكمية)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "أندريا 07 (اكتب 02 ومضاعفاتها بالكمية)",
             "SizeName": "",
             "Price": 0,
