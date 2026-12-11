@@ -8266,6 +8266,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جمبو خروف مكعب",
+        "Description": "اكتب 48 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "جمبو خروف أكياس",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
