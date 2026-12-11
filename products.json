@@ -7392,9 +7392,17 @@
         ]
       },
       {
-        "Name": "الفول / الفويلة / الفول المقشر",
+        "Name": "الفويلة / الفول / الفول المقشر",
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
+          {
+            "MarketName": "فويلة (كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
           {
             "MarketName": "فول (كغ)",
             "SizeName": "",
