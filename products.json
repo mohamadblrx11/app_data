@@ -9614,6 +9614,14 @@
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "كبير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
