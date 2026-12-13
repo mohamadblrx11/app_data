@@ -11356,6 +11356,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرشاة أسنان",
+        "Description": "حدد الحجم والنوع",
+        "Variations": [
+          {
+            "MarketName": "صغيرة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "فرشاة أسنان",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كبيرة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "فرشاة أسنان",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
