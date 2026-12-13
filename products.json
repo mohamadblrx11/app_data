@@ -11320,6 +11320,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سواك",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "(وحدة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "سواك",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
