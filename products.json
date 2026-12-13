@@ -11334,6 +11334,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "معجون أسنان",
+        "Description": "حدد الحجم والنوع",
+        "Variations": [
+          {
+            "MarketName": "كبير سينيال",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "معجون أسنان",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "صغير سينيال",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "معجون أسنان",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
