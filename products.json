@@ -7498,13 +7498,13 @@
         ]
       },
       {
-        "Name": "طماطم الحارة 400غ",
+        "Name": "طماطم",
         "Description": "اكتب 24 ومضاعفاتها بالكمية",
         "Variations": [
           {
             "MarketName": "الحارة 400غ",
             "SizeName": "",
-            "Price": 0,
+            "Price": 172,
             "Unit": "اكتب 24 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
