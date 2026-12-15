@@ -7676,6 +7676,14 @@
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "لورصو",
+            "SizeName": "",
+            "Price": 97.5,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
