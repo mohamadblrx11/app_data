@@ -11386,6 +11386,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زبدة ستار 200غ",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "(4كغ)",
+            "SizeName": "",
+            "Price": 154,
+            "Unit": "4 كغ في الكرطونة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
