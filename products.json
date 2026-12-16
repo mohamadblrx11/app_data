@@ -8011,13 +8011,13 @@
       },
       {
         "Name": "شاي 250غ الخيام",
-        "Description": "اكتب 04 ومضاعفاتها بالكمية",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
         "Variations": [
           {
             "MarketName": "1 - 5ك / ح",
             "SizeName": "",
             "Price": 360,
-            "Unit": "اكتب 04 ومضاعفاتها بالكمية",
+            "Unit": "ميزان اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
