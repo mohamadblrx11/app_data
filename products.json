@@ -11496,6 +11496,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حلوى الكبريس",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "(كيس) 12ك / ح",
+            "SizeName": "",
+            "Price": 635,
+            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
