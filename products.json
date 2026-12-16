@@ -7760,14 +7760,22 @@
         ]
       },
       {
-        "Name": "خل أبيض الأنوار",
-        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Name": "خل أبيض",
+        "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "خل أبيض الأنوار",
+            "MarketName": "الأنوار",
             "SizeName": "",
             "Price": 0,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "500 ملل سكوتي ليمون 8ق / ح",
+            "SizeName": "",
+            "Price": 82,
+            "Unit": "اكتب 08 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
