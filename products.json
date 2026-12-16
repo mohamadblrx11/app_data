@@ -11408,6 +11408,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شكولاطة ماكسن أماند",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "30 ق - ح",
+            "SizeName": "",
+            "Price": 148.55,
+            "Unit": "30 قطعة في الكرطونة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
