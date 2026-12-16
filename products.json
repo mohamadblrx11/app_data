@@ -8010,13 +8010,13 @@
         ]
       },
       {
-        "Name": "شاي 250غ القافلة1",
+        "Name": "شاي 250غ الخيام",
         "Description": "اكتب 04 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "شاي 250غ القافلة1",
+            "MarketName": "1 - 5ك / ح",
             "SizeName": "",
-            "Price": 0,
+            "Price": 360,
             "Unit": "اكتب 04 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
