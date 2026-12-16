@@ -7787,13 +7787,13 @@
       },
       {
         "Name": "مرغرين 250غ صول",
-        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Description": "اكتب 32 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "مرغرين 250غ صول",
+            "MarketName": "8ك (32ق) / ح",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "Price": 103.75,
+            "Unit": "اكتب 32 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
