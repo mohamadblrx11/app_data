@@ -11468,6 +11468,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شكولاطة ميني روش",
+        "Description": "اكتب 03 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "اكتب 03 ومضاعفاتها بالكمية",
+            "SizeName": "",
+            "Price": 220,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
