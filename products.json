@@ -11422,6 +11422,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سائل غسول أواني 650 مل تست",
+        "Description": "حدد الكمية",
+        "Variations": [
+          {
+            "MarketName": "12ق - ح",
+            "SizeName": "",
+            "Price": 161.5,
+            "Unit": "12 وحدة في الكرطونة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
