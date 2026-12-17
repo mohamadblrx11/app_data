@@ -1211,34 +1211,6 @@
         ]
       },
       {
-        "Name": "حامل حلويات لون ذهبي نخلة",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "قياسي",
-            "Price": 640,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290866086485235.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "فرشاة وملعقة صنع حلويات",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "طقم",
-            "Price": 190,
-            "Unit": "طقم",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290866351580815.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "معلاق مطبخ",
         "Description": "أواني منزلية",
         "Variations": [
