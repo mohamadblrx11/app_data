@@ -1405,6 +1405,21 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بيض السمان",
+        "Description": "عبوة 00",
+        "Variations": [
+          {
+            "MarketName": "عبوة 00 بيضة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة 00 بيضة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
