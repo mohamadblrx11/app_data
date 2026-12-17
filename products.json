@@ -1245,9 +1245,17 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "حضنة",
+            "MarketName": "عام",
             "SizeName": "",
             "Price": 105,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "حضنة",
+            "SizeName": "",
+            "Price": 0,
             "Unit": "دلو",
             "ImagePath": "",
             "IsAvailable": true
