@@ -1957,6 +1957,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جمبو دجاج أكياس",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "كيس صغير",
+            "SizeName": "",
+            "Price": 10,
+            "Unit": "كيس صغير",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
