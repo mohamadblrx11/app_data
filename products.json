@@ -7472,9 +7472,9 @@
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "سفينة متوسط كغ معلب 10ع / ح",
+            "MarketName": "سفينة متوسط كغ معلب 10ع / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 153,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
@@ -7490,13 +7490,13 @@
           {
             "MarketName": "سفينة رقيق كلغ معلب 10ع / ح",
             "SizeName": "",
-            "Price": 0,
+            "Price": 150,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
           {
-            "MarketName": "النخلة كغ معلب 10ع / ح",
+            "MarketName": "النخلة كغ معلب متوسط 10ع / ح",
             "SizeName": "",
             "Price": 125,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
@@ -7504,7 +7504,7 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "البركة كغ معلب 10ع / قب",
+            "MarketName": "البركة كغ معلب متوسط 10ع / قب",
             "SizeName": "",
             "Price": 154,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
