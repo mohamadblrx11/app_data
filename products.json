@@ -7039,10 +7039,10 @@
         "Description": "رزمة (حزمة)",
         "Variations": [
           {
-            "MarketName": "أكياس الخبز (رزمة)",
+            "MarketName": "قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "رزمة",
+            "Price": 115,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
