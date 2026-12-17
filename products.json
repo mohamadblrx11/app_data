@@ -1202,9 +1202,9 @@
           },
           {
             "MarketName": "التسليم والتسلم (يوميا عدا الجمعة)",
-            "SizeName": "3 قطع",
-            "Price": 350,
-            "Unit": "طقم",
+            "SizeName": "صباحا: 13h30-12h00 / مساء: 21h00-17h30",
+            "Price": 0,
+            "Unit": "في الظروف العادية",
             "ImagePath": "",
             "IsAvailable": true
           },
