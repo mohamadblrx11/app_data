@@ -1211,20 +1211,6 @@
         ]
       },
       {
-        "Name": "وعاء زجاجي متعدد الاستعمال",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "قياسي",
-            "Price": 640,
-            "Unit": "قطعة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "سكرية",
         "Description": "أواني منزلية",
         "Variations": [
