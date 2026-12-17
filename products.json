@@ -1479,6 +1479,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر (5كلغ)",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 455,
+            "Unit": "عبوة 5كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سيفيتال",
+            "SizeName": "",
+            "Price": 455,
+            "Unit": "عبوة 5كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
