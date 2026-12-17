@@ -7804,15 +7804,15 @@
         "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "الأنوار",
+            "MarketName": "الأنوار - 20ق / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 76,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
           {
-            "MarketName": "500 ملل سكوتي ليمون 8ق / ح",
+            "MarketName": "500 ملل سكوتي ليمون 8ق / مح",
             "SizeName": "",
             "Price": 82,
             "Unit": "اكتب 08 ومضاعفاتها بالكمية",
