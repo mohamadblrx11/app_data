@@ -7442,10 +7442,10 @@
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "فويلة (كغ)",
+            "MarketName": "فويلة ميزان (كغ) أمبرة / قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "Price": 294,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
