@@ -1525,20 +1525,6 @@
             "IsAvailable": true
           }
         ]
-      },
-      {
-        "Name": "بخارة كهربية",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "قياسي",
-            "Price": 1450,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290868476428841.png",
-            "IsAvailable": true
-          }
-        ]
       }
     ]
   },
