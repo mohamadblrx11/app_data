@@ -1185,11 +1185,11 @@
         "Description": "انقر على الصورة باليمين لإضافة التوصيل والاطلاع على شروط الخدمة",
         "Variations": [
           {
-            "MarketName": "عام",
+            "MarketName": "مستحقات التوصيل أضفها للسلة لتصلك مشترياتك في الموعد",
             "SizeName": "06 قطع",
-            "Price": 350,
-            "Unit": "طقم",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290853714380047.png",
+            "Price": 280,
+            "Unit": "وحدة",
+            "ImagePath": "",
             "IsAvailable": true
           },
           {
