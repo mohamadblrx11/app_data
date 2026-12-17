@@ -7450,6 +7450,14 @@
             "IsAvailable": true
           },
           {
+            "MarketName": "فويلة ميزان (كغ) / قب",
+            "SizeName": "",
+            "Price": 330,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "فول (كغ)",
             "SizeName": "",
             "Price": 0,
