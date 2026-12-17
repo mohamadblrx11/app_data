@@ -1579,6 +1579,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جلبانة يابسة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ميزان (كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
