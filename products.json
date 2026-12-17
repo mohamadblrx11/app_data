@@ -7081,10 +7081,10 @@
         "Description": "رزمة/حزمة",
         "Variations": [
           {
-            "MarketName": "أكياس كبيرة 10 كلغ (رزمة)",
-            "SizeName": "لتر",
-            "Price": 0,
-            "Unit": "رزمة / حزمة",
+            "MarketName": "قب",
+            "SizeName": "",
+            "Price": 95,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
