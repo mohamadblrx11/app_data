@@ -1451,6 +1451,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر كغ معلب",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 85,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
