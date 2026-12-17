@@ -1261,6 +1261,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء معدني 1.5ل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 35,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سلسبيل",
+            "SizeName": "",
+            "Price": 45,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
