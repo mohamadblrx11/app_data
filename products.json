@@ -11510,6 +11510,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بسكويت ماكسن 15ق",
+        "Description": "اكتب 20 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "20و/ ح",
+            "SizeName": "",
+            "Price": 175,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
