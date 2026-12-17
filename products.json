@@ -1523,6 +1523,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "لوبيا حمراء",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ميزان (كغ) عام",
+            "SizeName": "",
+            "Price": 375,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
