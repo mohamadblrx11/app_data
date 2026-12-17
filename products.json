@@ -1211,42 +1211,6 @@
         ]
       },
       {
-        "Name": "صحن زجاجي",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "مقاس 28",
-            "Price": 680,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290860806803761.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "صحن عادي",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "مقاس 20",
-            "Price": 95,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290861713385926.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "مقاس 22",
-            "Price": 125,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290861882943007.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "صحن سلطة عميق اينوكس",
         "Description": "أواني منزلية",
         "Variations": [
