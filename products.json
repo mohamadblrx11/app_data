@@ -7106,12 +7106,12 @@
       },
       {
         "Name": "أكياس مهملات (وحدة)",
-        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Description": "كيس",
         "Variations": [
           {
-            "MarketName": "أكياس مهملات (وحدة)",
+            "MarketName": "عادية 60×40 / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 36,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
