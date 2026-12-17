@@ -1211,56 +1211,6 @@
         ]
       },
       {
-        "Name": "إبريق اينوكس",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "0.35 لتر",
-            "Price": 980,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290854831875808.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "0.75 لتر",
-            "Price": 1550,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290855043546399.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "طقم شاي كامل",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "12 قطعة",
-            "Price": 9200,
-            "Unit": "طقم",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290855398524941.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "وعاء زجاجي متعدد الاستعمال",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "قياسي",
-            "Price": 640,
-            "Unit": "قطعة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "سكرية",
         "Description": "أواني منزلية",
         "Variations": [
