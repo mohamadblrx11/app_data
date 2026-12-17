@@ -1209,10 +1209,10 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "عام",
-            "SizeName": "",
+            "MarketName": "التسليم والاستلام (يوميا عدا الجمعة)",
+            "SizeName": "يمكن للزبون إضافة المكان والزمان الذي يناسبه مع الملاحظات والمقترحات قي خانة العنوان",
             "Price": 0,
-            "Unit": "طقم",
+            "Unit": "عام",
             "ImagePath": "",
             "IsAvailable": true
           }
