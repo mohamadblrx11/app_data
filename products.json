@@ -1345,6 +1345,21 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "زيت المائدة 1ل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 125,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
