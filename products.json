@@ -1733,6 +1733,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فويلة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ميزان (رطل)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
