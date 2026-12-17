@@ -1211,20 +1211,6 @@
         ]
       },
       {
-        "Name": "حاملة طراشين ورق",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "زجاجية",
-            "SizeName": "قياسي",
-            "Price": 280,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290865473984367.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "حامل حلويات لون ذهبي نخلة",
         "Description": "أواني منزلية",
         "Variations": [
