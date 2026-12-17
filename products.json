@@ -8054,8 +8054,8 @@
         ]
       },
       {
-        "Name": "شاي 250غ فردوس",
-        "Description": "اكتب 4 ومضاعفاتها بالكمية",
+        "Name": "شاي 250غ فردوس (كل الأنواع المتوفرة)",
+        "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
             "MarketName": "1 - 20ع / قب",
@@ -8069,6 +8069,14 @@
             "MarketName": "1 - ميزان 5ك / قب",
             "SizeName": "",
             "Price": 327.5,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "2 - ميزان 5ك / قب",
+            "SizeName": "",
+            "Price": 292.5,
             "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
