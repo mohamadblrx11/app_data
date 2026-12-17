@@ -11560,6 +11560,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حلوى نابوليتانو",
+        "Description": "كيس",
+        "Variations": [
+          {
+            "MarketName": "10ك / ح",
+            "SizeName": "",
+            "Price": 275,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
