@@ -1209,20 +1209,6 @@
             "IsAvailable": true
           }
         ]
-      },
-      {
-        "Name": "سجادة مطبخ",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "3 قطع",
-            "Price": 870,
-            "Unit": "طقم",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290868235470552.png",
-            "IsAvailable": true
-          }
-        ]
       }
     ]
   },
