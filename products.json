@@ -1845,6 +1845,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طماطم 400غ عمور",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
