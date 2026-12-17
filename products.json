@@ -1391,6 +1391,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بيض عرب",
+        "Description": "بلاكة",
+        "Variations": [
+          {
+            "MarketName": "بلاكة",
+            "SizeName": "",
+            "Price": 110,
+            "Unit": "بلاكة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
