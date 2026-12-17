@@ -1943,6 +1943,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جمبو خروف مكعبات",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "مكعب",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "مكعب",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
