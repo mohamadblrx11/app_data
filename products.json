@@ -1225,20 +1225,6 @@
         ]
       },
       {
-        "Name": "حامل فواكه زجاجية",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "قياسي",
-            "Price": 260,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290865707497462.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "حامل حلويات لون ذهبي نخلة",
         "Description": "أواني منزلية",
         "Variations": [
