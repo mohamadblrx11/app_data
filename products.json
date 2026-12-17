@@ -1873,6 +1873,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طماطم 400غ كينقتوم",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علب",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
