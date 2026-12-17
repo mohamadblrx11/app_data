@@ -1194,10 +1194,10 @@
           },
           {
             "MarketName": "مزخرف",
-            "SizeName": "06 قطع",
-            "Price": 350,
-            "Unit": "طقم",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290854030966396.png",
+            "SizeName": "الغذاء: 10h00-00h00 / العشاء: 17h45-10h01",
+            "Price": 0,
+            "Unit": "شروط الخدمة",
+            "ImagePath": "",
             "IsAvailable": true
           },
           {
