@@ -1537,6 +1537,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عدس",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ميزان (كغ)",
+            "SizeName": "",
+            "Price": 230,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
