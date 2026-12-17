@@ -1971,6 +1971,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جمبو خروف أكياس",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "كيس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس صغير",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
