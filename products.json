@@ -7067,10 +7067,10 @@
         "Description": "رزمة (حزمة)",
         "Variations": [
           {
-            "MarketName": "أكياس متوسطة 5كغ (رزمة)",
-            "SizeName": "كغ",
-            "Price": 0,
-            "Unit": "رزمة (حزمة)",
+            "MarketName": "40ك / قب",
+            "SizeName": "",
+            "Price": 53.5,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
