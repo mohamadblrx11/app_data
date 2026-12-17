@@ -11560,6 +11560,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "دشيشة (كغ)",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "ميزان",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "حدد الكمية المطلوبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
