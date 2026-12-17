@@ -8088,10 +8088,10 @@
         "Description": "اكتب 4 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "1 / ح",
+            "MarketName": "1 (200غ) - 20ع / قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 04 ومضاعفاتها بالكمية",
+            "Price": 281,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
