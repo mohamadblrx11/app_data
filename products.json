@@ -1362,10 +1362,11 @@
           {
             "MarketName": "إيليو",
             "SizeName": "",
-            "Price": 0,
+            "Price": 125,
             "Unit": "قارورة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       }
