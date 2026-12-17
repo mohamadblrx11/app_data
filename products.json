@@ -1929,6 +1929,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جمبو دجاج مكعبات",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "مكعب",
+            "SizeName": "",
+            "Price": 15,
+            "Unit": "مكعب",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
