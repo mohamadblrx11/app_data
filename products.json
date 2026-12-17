@@ -1297,6 +1297,30 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زيت المائدة 5ل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 650,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "إيليو",
+            "SizeName": "",
+            "Price": 650,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
