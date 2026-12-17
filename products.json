@@ -1321,6 +1321,30 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "زيت المائدة 2ل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "إيليو",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
