@@ -1707,14 +1707,14 @@
         ]
       },
       {
-        "Name": "مقرون",
+        "Name": "فول",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "500غ عام",
+            "MarketName": "ميزان (رطل)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "عبوة 500غ",
+            "Unit": "رطل",
             "ImagePath": "",
             "IsAvailable": true
           }
