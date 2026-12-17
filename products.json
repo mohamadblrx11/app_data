@@ -7908,11 +7908,19 @@
         ]
       },
       {
-        "Name": "تونة طماطم (علبة)",
+        "Name": "تونة (علبة)",
         "Description": "اكتب 03 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "تونة طماطم (علبة)",
+            "MarketName": "طماطم",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "زيت",
             "SizeName": "",
             "Price": 0,
             "Unit": "اكتب 03 ومضاعفاتها بالكمية",
