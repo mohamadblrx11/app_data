@@ -7469,7 +7469,7 @@
       },
       {
         "Name": "طعام",
-        "Description": "اكتب 20 ومضاعفاتها بالكمية",
+        "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
             "MarketName": "سفينة متوسط كغ معلب 10ع / ح",
@@ -7496,10 +7496,10 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "النخلة كغ معلب 20ع / ح",
+            "MarketName": "النخلة كغ معلب 10ع / ح",
             "SizeName": "",
             "Price": 125,
-            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
