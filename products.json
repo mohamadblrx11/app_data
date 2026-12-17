@@ -1225,23 +1225,23 @@
         ]
       },
       {
-        "Name": "تبالة / ملاحة",
+        "Name": "صينية اينوكس",
         "Description": "أواني منزلية",
         "Variations": [
           {
-            "MarketName": "اينوكس",
-            "SizeName": "قياسي",
-            "Price": 125,
+            "MarketName": "عام",
+            "SizeName": "30.5 سم",
+            "Price": 395,
             "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290864438161310.png",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290862855942816.png",
             "IsAvailable": true
           },
           {
-            "MarketName": "زجاجية ذهبية",
-            "SizeName": "قياسي",
-            "Price": 190,
+            "MarketName": "عام",
+            "SizeName": "35.5 سم",
+            "Price": 480,
             "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290864565628469.png",
+            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290862998208824.png",
             "IsAvailable": true
           }
         ]
