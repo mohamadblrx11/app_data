@@ -7952,17 +7952,33 @@
         "Description": "اكتب 03 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "طماطم",
+            "MarketName": "طماطم 60غ فيفا / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 63.5,
             "Unit": "اكتب 03 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
           {
-            "MarketName": "زيت",
+            "MarketName": "زيت 60غ فيفا / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 63.5,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "طماطم مارتون/ قب",
+            "SizeName": "",
+            "Price": 118.5,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "زيت ريكامار / قب",
+            "SizeName": "",
+            "Price": 116.5,
             "Unit": "اكتب 03 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
