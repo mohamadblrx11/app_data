@@ -1551,6 +1551,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عدس أحمر",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ميزان (كغ)",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
