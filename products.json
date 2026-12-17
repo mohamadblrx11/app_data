@@ -1420,6 +1420,37 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "ملح",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "(كغ) عام",
+            "SizeName": "",
+            "Price": 45,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "(كغ) أجاج",
+            "SizeName": "",
+            "Price": 45,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "(كغ) لوطاية",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
