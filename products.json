@@ -1705,6 +1705,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مقرون",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "500غ عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة 500غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
