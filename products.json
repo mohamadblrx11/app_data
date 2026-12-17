@@ -7256,9 +7256,9 @@
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "فرينة سفينة (كغ)",
+            "MarketName": "فرينة سفينة (كغ) - 10ع / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 61.5,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
