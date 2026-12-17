@@ -1677,6 +1677,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرينة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "كغ معلب عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
