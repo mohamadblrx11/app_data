@@ -11548,20 +11548,6 @@
         ]
       },
       {
-        "Name": "بطارية آر 3 / 777",
-        "Description": "اكتب 36 ومضاعفاتها بالكمية",
-        "Variations": [
-          {
-            "MarketName": "ا",
-            "SizeName": "",
-            "Price": 20.5,
-            "Unit": "اكتب 36 ومضاعفاتها بالكمية",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "دشيشة (كغ)",
         "Description": "حدد الكمية المطلوبة",
         "Variations": [
