@@ -7187,9 +7187,17 @@
         "Description": "اكتب 15 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "كلغ معلب أجاج 15ك / ح",
+            "MarketName": "كلغ معلب أجاج - 15ك / مح",
             "SizeName": "",
             "Price": 40,
+            "Unit": "اكتب 15 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كلغ معلب ممتاز - 15ك / قب",
+            "SizeName": "",
+            "Price": 36,
             "Unit": "اكتب 15 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
