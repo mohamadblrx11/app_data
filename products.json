@@ -7678,9 +7678,9 @@
         "Description": "اكتب 12 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "المرجان",
+            "MarketName": "المرجان / بق",
             "SizeName": "",
-            "Price": 0,
+            "Price": 99.5,
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
