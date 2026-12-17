@@ -1225,42 +1225,6 @@
         ]
       },
       {
-        "Name": "صينية اينوكس",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "30.5 سم",
-            "Price": 395,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290862855942816.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "35.5 سم",
-            "Price": 480,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290862998208824.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "طاجين اينوكس ممتاز",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "3 قطع",
-            "Price": 6900,
-            "Unit": "طقم",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290863967436450.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "تبالة / ملاحة",
         "Description": "أواني منزلية",
         "Variations": [
