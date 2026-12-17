@@ -7092,13 +7092,13 @@
       },
       {
         "Name": "أكياس التجميد (رزمة)",
-        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Description": "رزمة / حزمة",
         "Variations": [
           {
-            "MarketName": "أكياس التجميد (رزمة)",
+            "MarketName": "قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "Price": 58.5,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
