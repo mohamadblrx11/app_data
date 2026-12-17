@@ -7674,22 +7674,14 @@
         ]
       },
       {
-        "Name": "عسيلة 500غ",
+        "Name": "عسيلة 500غ المرجان",
         "Description": "اكتب 12 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "المرجان / بق",
+            "MarketName": "12ع / بق",
             "SizeName": "",
             "Price": 99.5,
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "الدب - ح",
-            "SizeName": "",
-            "Price": 97.5,
-            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
