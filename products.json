@@ -1477,6 +1477,14 @@
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "سيفيتال",
+            "SizeName": "",
+            "Price": 180,
+            "Unit": "عبوة 2كغ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
