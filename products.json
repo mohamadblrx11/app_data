@@ -7958,14 +7958,14 @@
         ]
       },
       {
-        "Name": "تونة زيت (علبة)",
-        "Description": "اكتب 03 ومضاعفاتها بالكمية",
+        "Name": "سردين (علبة)",
+        "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "تونة زيت (علبة)",
+            "MarketName": "طماطم 30ع / ح",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "Price": 155,
+            "Unit": "حدد الكمية المطلوبة",
             "ImagePath": "",
             "IsAvailable": true
           }
