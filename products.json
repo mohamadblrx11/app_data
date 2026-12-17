@@ -1211,36 +1211,6 @@
         ]
       },
       {
-        "Name": "معلاق مطبخ",
-        "Description": "أواني منزلية",
-        "Variations": [
-          {
-            "MarketName": "فردي",
-            "SizeName": "عادي",
-            "Price": 0,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290867316094834.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "لون ذهبي",
-            "SizeName": "قياسي",
-            "Price": 190,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290871117333440.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "متعدد الاستعمال",
-            "SizeName": "لون ذهبي",
-            "Price": 450,
-            "Unit": "قطعة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639290871288855941.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "سجادة مطبخ",
         "Description": "أواني منزلية",
         "Variations": [
