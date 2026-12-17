@@ -1231,6 +1231,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ماء معدني 5ل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "حضنة",
+            "SizeName": "",
+            "Price": 105,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
