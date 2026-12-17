@@ -7209,7 +7209,15 @@
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "معلب كريستال 10ق / ح",
+            "MarketName": "كلغ معلب كريستال 10ق / مح",
+            "SizeName": "",
+            "Price": 89,
+            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كلغ معلب نور لابل 10ق / مح",
             "SizeName": "",
             "Price": 89,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
@@ -7220,7 +7228,7 @@
             "MarketName": "سكر (02 كلغ)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "Unit": "اكتب 02 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
