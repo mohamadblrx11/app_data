@@ -11592,10 +11592,10 @@
         "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "ميزان",
+            "MarketName": "ميزان - 25ك / قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "حدد الكمية المطلوبة",
+            "Price": 95,
+            "Unit": "اكتب 25 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
