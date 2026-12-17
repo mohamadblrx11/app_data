@@ -1747,6 +1747,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مقرون",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "رطل عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
