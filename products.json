@@ -1803,6 +1803,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "محمصة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "رطل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
