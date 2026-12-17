@@ -7656,14 +7656,22 @@
         ]
       },
       {
-        "Name": "هريسة 400غ",
-        "Description": "اكتب 24 ومضاعفاتها بالكمية",
+        "Name": "هريسة",
+        "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "هريسة 400غ",
+            "MarketName": "400غ",
             "SizeName": "",
             "Price": 0,
             "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "800غ سي بي / قب",
+            "SizeName": "",
+            "Price": 258,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
