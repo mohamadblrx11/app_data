@@ -7353,12 +7353,12 @@
       },
       {
         "Name": "عدس (كل الأنواع المتوفرة)",
-        "Description": "اكتب 10 ومضاعفاتها بالكمية",
+        "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "عدس",
+            "MarketName": "ميزان كغ - 10ك / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 213,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
