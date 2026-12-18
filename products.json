@@ -2741,11 +2741,10 @@
           {
             "MarketName": "المرجان",
             "SizeName": "",
-            "Price": 0,
+            "Price": 133,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
