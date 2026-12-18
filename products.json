@@ -4061,6 +4061,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جاكس عادي",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عادي",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
