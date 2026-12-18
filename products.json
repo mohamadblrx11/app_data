@@ -3129,6 +3129,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شكولاطة طلي",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "أنبوب أوبتيلا 5دج",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
