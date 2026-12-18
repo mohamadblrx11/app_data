@@ -2967,6 +2967,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية 300غ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
