@@ -2927,11 +2927,11 @@
         ]
       },
       {
-        "Name": "شامية",
+        "Name": "شامية 80غ فراشة",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "80غ الفراشة",
+            "MarketName": "عبوة",
             "SizeName": "",
             "Price": 0,
             "Unit": "عبوة",
