@@ -2573,6 +2573,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "خميرة خبز 125غ آقل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عبوة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
