@@ -3310,7 +3310,8 @@
             "Price": 0,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "شوكو كانديا لتر",
@@ -3318,7 +3319,8 @@
             "Price": 0,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "شوكو كانديا 20سل",
@@ -3326,7 +3328,8 @@
             "Price": 0,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "شوكو كانديا 125 ملل",
@@ -3334,12 +3337,13 @@
             "Price": 0,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "دايلي جوي 125 ملل",
             "SizeName": "",
-            "Price": 0,
+            "Price": 10,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
@@ -3347,7 +3351,7 @@
           {
             "MarketName": "دايلي 20 سل",
             "SizeName": "",
-            "Price": 0,
+            "Price": 25,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
@@ -3355,7 +3359,7 @@
           {
             "MarketName": "دايلي لتر",
             "SizeName": "",
-            "Price": 0,
+            "Price": 80,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
@@ -3366,12 +3370,13 @@
             "Price": 0,
             "Unit": "قارورة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "حيوية تيانتي",
             "SizeName": "",
-            "Price": 0,
+            "Price": 80,
             "Unit": "قارورة",
             "ImagePath": "",
             "IsAvailable": true
