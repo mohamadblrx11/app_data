@@ -2459,7 +2459,7 @@
           {
             "MarketName": "عام",
             "SizeName": "",
-            "Price": 0,
+            "Price": 365,
             "Unit": "وزنة 250غ",
             "ImagePath": "",
             "IsAvailable": true
