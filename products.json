@@ -2561,11 +2561,11 @@
         ]
       },
       {
-        "Name": "خميرة خبز صاف 125",
+        "Name": "فلون",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عبوة",
+            "MarketName": "نوارة شوكو",
             "SizeName": "",
             "Price": 0,
             "Unit": "عبوة",
