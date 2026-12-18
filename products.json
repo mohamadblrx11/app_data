@@ -2139,6 +2139,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زيت الزيتون",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "لتر عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
