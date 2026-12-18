@@ -3991,6 +3991,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون غسيل مسحوق",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "300غ تست",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
