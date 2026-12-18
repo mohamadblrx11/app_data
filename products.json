@@ -3365,6 +3365,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق المطبخ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "لفافتان عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
