@@ -2735,6 +2735,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مادلين 12 قطعة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "الشروق",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
