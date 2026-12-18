@@ -2489,6 +2489,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مليكوسبراي 500غ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
