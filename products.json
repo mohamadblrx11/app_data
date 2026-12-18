@@ -4019,6 +4019,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بونجة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "صغيرة عادية",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
