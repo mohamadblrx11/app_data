@@ -3141,7 +3141,7 @@
           {
             "MarketName": "وحدة 10 دج",
             "SizeName": "",
-            "Price": 0,
+            "Price": 10,
             "Unit": "وحدة",
             "ImagePath": "",
             "IsAvailable": true
