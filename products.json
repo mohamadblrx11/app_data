@@ -3309,6 +3309,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق الألمنيوم",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "5م وفاء",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علية",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
