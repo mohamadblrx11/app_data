@@ -2777,6 +2777,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مادلين 21 قطعة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "الشروق",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
