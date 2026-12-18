@@ -3547,6 +3547,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عود الأسنان",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "صغير عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
