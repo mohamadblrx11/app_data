@@ -2475,6 +2475,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قهوة خضراء أرابيكا",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "(كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
