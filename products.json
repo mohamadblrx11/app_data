@@ -2245,10 +2245,11 @@
           {
             "MarketName": "عام",
             "SizeName": "",
-            "Price": 0,
+            "Price": 65,
             "Unit": "قارورة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
