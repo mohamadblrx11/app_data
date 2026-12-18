@@ -2057,11 +2057,11 @@
         ]
       },
       {
-        "Name": "سردين",
+        "Name": "سردين طماطم",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "طماطم",
+            "MarketName": "عام",
             "SizeName": "",
             "Price": 0,
             "Unit": "علبة",
