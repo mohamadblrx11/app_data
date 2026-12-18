@@ -2251,6 +2251,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مرغرين 500غ لابل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عبوة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
