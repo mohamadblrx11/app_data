@@ -3709,6 +3709,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حفظات نسائية",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "أوان ماكسي",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
