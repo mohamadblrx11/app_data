@@ -2939,6 +2939,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية العلبة الزرقاء الصغيرة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عبوة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
