@@ -3695,6 +3695,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أوكسيدون",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "لوريات 30",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
