@@ -3271,6 +3271,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مشروبات غازية",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "زعيم 1ل كولا",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
