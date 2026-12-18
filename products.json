@@ -2756,20 +2756,18 @@
           {
             "MarketName": "المرجان",
             "SizeName": "",
-            "Price": 0,
+            "Price": 145,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "ميزان عام",
             "SizeName": "",
-            "Price": 0,
+            "Price": 145,
             "Unit": "وزنة 500غ",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
