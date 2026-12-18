@@ -1738,7 +1738,8 @@
             "Price": 0,
             "Unit": "رطل",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
