@@ -2055,6 +2055,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سردين",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "طماطم",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
