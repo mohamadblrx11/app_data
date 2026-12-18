@@ -2193,6 +2193,14 @@
             "Unit": "",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "لتر عام",
+            "SizeName": "",
+            "Price": 1180,
+            "Unit": "قارورة لتر",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
