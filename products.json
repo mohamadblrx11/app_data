@@ -2105,6 +2105,14 @@
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "ريكامار",
+            "SizeName": "",
+            "Price": 125,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
