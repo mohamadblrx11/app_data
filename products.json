@@ -2671,6 +2671,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر كلاصي 700غ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "المرجان",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
