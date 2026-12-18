@@ -3921,6 +3921,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صانيبو",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "قارورة الأمير خزامة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
