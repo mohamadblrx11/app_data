@@ -3351,6 +3351,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "طراشين اليدين",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة 80ق عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
