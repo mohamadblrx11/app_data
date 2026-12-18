@@ -2237,6 +2237,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مرغرين 250غ لابل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
