@@ -3219,6 +3219,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حلوى",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "900غ كبريس",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
