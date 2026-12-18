@@ -1553,6 +1553,14 @@
             "Unit": "كغ",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "أحمر ميزان (كغ)",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
