@@ -4289,6 +4289,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أكياس",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "التجميد رزمة 00 كيس",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "حزمة 00 كيس",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
