@@ -2461,6 +2461,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قهوة خضراء روبيستا",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "(كغ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
