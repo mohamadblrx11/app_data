@@ -3723,6 +3723,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "حفظات أطفال",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "دادا 03",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
