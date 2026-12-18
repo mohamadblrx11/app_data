@@ -2875,6 +2875,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قفريط دوبل ميكس",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "شوكو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
