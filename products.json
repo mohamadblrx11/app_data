@@ -2861,6 +2861,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قفريط 36 قطعة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "أحسن بيمو شوكو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
