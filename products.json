@@ -1498,7 +1498,7 @@
           {
             "MarketName": "عام",
             "SizeName": "",
-            "Price": 455,
+            "Price": 450,
             "Unit": "عبوة 5كغ",
             "ImagePath": "",
             "IsAvailable": true
@@ -1509,7 +1509,8 @@
             "Price": 455,
             "Unit": "عبوة 5كغ",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
