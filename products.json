@@ -1660,9 +1660,9 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "متوسط كلغ معلب عام",
+            "MarketName": "متوسط كلغ معلب سفينة",
             "SizeName": "",
-            "Price": 0,
+            "Price": 165,
             "Unit": "كغ",
             "ImagePath": "",
             "IsAvailable": true
