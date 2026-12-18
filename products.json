@@ -1674,13 +1674,20 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "ميزان (كغ)",
+            "MarketName": "ميزان (كغ) خشينة",
             "SizeName": "",
-            "Price": 0,
+            "Price": 125,
             "Unit": "كغ",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ميزان (كغ) متوسطة",
+            "SizeName": "",
+            "Price": 125,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
