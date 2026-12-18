@@ -1620,11 +1620,10 @@
           {
             "MarketName": "500غ عام",
             "SizeName": "",
-            "Price": 0,
+            "Price": 145,
             "Unit": "كغ",
             "ImagePath": "",
-            "IsAvailable": true,
-            "Stock": 145
+            "IsAvailable": true
           }
         ]
       },
