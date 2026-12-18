@@ -3737,6 +3737,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أعواد ثقاب",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة صغيرة عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
