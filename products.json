@@ -3054,16 +3054,17 @@
         ]
       },
       {
-        "Name": "شامية العلبة الزرقاء الكبيرة",
+        "Name": "شامية العلبة الزرقاء",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "علبة",
+            "MarketName": "صغيرة",
             "SizeName": "",
             "Price": 0,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
