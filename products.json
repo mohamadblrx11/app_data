@@ -3323,6 +3323,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق الطهي",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "10م عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
