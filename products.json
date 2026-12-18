@@ -2780,7 +2780,8 @@
             "Price": 0,
             "Unit": "عام",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
