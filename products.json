@@ -2805,6 +2805,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قاطو دادي شوكو",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
