@@ -3977,6 +3977,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون غسالة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "سائل عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
