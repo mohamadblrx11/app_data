@@ -4167,6 +4167,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "غراء سريع",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "مرهم عادي عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
