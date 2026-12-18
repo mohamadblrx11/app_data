@@ -2293,6 +2293,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سمن 500غ المرجان",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عبوة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
