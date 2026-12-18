@@ -4103,6 +4103,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرطوار",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "صغير عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
