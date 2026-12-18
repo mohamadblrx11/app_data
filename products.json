@@ -2377,6 +2377,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جبن 16 قطعة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
