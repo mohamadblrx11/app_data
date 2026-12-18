@@ -3631,6 +3631,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "تيفيا",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "صغيرة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
