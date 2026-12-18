@@ -2589,11 +2589,19 @@
         ]
       },
       {
-        "Name": "خميرة خبز 125غ فيفا",
+        "Name": "خميرة خبز 125غ",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عبوة",
+            "MarketName": "آقل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "فيفا",
             "SizeName": "",
             "Price": 0,
             "Unit": "عبوة",
