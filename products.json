@@ -1450,7 +1450,8 @@
             "Price": 0,
             "Unit": "كغ",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
