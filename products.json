@@ -3031,6 +3031,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "النوقة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "وحدة 10 دج",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
