@@ -2335,6 +2335,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرماج موندور 1.8 كغ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عبوة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
