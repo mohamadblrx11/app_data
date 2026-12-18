@@ -2721,6 +2721,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مادلين 8 قطع",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "الشروق",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
