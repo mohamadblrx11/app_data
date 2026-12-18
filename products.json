@@ -3949,6 +3949,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "غسول اليدين",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "قارورة عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
