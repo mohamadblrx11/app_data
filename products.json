@@ -3795,6 +3795,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ملطف جو",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام بعطر عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
