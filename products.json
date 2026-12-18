@@ -2925,6 +2925,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "80غ الفراشة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
