@@ -3565,11 +3565,19 @@
         ]
       },
       {
-        "Name": "عود الأسنان",
+        "Name": "للأسنان",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "صغير عام",
+            "MarketName": "فرشاة صغيرة عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "عودان صغيرة عام",
             "SizeName": "",
             "Price": 0,
             "Unit": "علبة",
