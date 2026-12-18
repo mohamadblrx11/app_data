@@ -2013,6 +2013,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مربى 800غ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "مشمش تلواز",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
