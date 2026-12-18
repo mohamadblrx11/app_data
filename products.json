@@ -4223,6 +4223,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مصباح",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "آل أو دي 12 وات",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
