@@ -2927,14 +2927,54 @@
         ]
       },
       {
-        "Name": "شامية 80غ فراشة",
+        "Name": "مكسرات",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عبوة",
+            "MarketName": "كوكاو عادي بالقشور (رطل)",
             "SizeName": "",
             "Price": 0,
-            "Unit": "عبوة",
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كوكاو مقشر (250غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كوكاو مالح (250غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كوكاو مجمر (250غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كوكاو جلجلان حلو (250غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كوكاو مقشر أبيض (250غ)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250غ",
             "ImagePath": "",
             "IsAvailable": true
           }
