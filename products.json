@@ -1763,7 +1763,7 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "رطل عام",
+            "MarketName": "رطل سفينة",
             "SizeName": "",
             "Price": 79,
             "Unit": "رطل",
