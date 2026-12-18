@@ -3751,6 +3751,36 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قداحة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "مطبخ عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "شخصية قفلة عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "شخصية عجلة عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
