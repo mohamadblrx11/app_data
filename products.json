@@ -2279,6 +2279,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سمن المرجان 300غ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عبوة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
