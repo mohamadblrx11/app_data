@@ -1985,6 +1985,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "أميلا",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ليمون كيس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس صغير",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
