@@ -3589,6 +3589,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مزيل عرق",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "نسائي عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
