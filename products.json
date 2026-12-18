@@ -2995,6 +2995,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شامية 250غ (ميزان)",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "فستق",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "شوكو",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
