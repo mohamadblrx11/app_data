@@ -3963,6 +3963,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "غسول أواني",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "قارورة صغيرة ازيس بريل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
