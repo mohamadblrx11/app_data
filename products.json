@@ -3681,6 +3681,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صبيغة الشعر أندريا",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "07",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
