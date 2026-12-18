@@ -2209,6 +2209,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "زبدة ستار 200غ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "تبريد",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
