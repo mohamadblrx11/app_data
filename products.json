@@ -2532,7 +2532,8 @@
             "Price": 0,
             "Unit": "وزنة كغ",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
