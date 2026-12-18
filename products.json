@@ -3435,6 +3435,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شفرات حلاقة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "علبة 5 شفرات",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
