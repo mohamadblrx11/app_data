@@ -2433,6 +2433,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قهوة 250غ ميزان",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وزنة 250غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
