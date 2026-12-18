@@ -4131,6 +4131,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عصا مكنسة وفرطوار",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة واحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
