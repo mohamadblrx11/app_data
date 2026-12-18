@@ -3388,10 +3388,10 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "زعيم 1ل كولا",
+            "MarketName": "زعيم 1ل",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "",
+            "Price": 65,
+            "Unit": "قارورة لتر",
             "ImagePath": "",
             "IsAvailable": true
           }
