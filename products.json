@@ -2041,6 +2041,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "عسيلة كغ",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "المرجان",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
