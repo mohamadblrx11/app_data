@@ -3935,6 +3935,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "جافيل",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "قارورة عادية ناصح",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
