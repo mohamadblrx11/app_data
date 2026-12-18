@@ -1999,6 +1999,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مربى",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "مشمس تلواز",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عابة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
