@@ -2657,6 +2657,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر فاني نوارة",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "كيس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس 00غ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
