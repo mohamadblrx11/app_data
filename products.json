@@ -1788,9 +1788,9 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "رطل",
+            "MarketName": "رطل سفينة",
             "SizeName": "",
-            "Price": 0,
+            "Price": 79,
             "Unit": "رطل",
             "ImagePath": "",
             "IsAvailable": true
