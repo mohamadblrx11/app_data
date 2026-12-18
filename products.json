@@ -3337,6 +3337,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "ورق شفاف",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "05 م عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
