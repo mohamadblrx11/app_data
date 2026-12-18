@@ -3645,6 +3645,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مزيل الشعر",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "آل سان",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "الغالية كيس صغير",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
