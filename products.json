@@ -4209,6 +4209,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "بطاريات سخان المياه",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "ثنائية عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
