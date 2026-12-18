@@ -2791,6 +2791,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "قاطو تانغو",
+        "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
+        "Variations": [
+          {
+            "MarketName": "شوكو (علبة)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
