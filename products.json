@@ -4976,36 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "خل",
-        "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "خل أحمر الأنوار",
-            "SizeName": "قارورة",
-            "Price": 80,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "ناصح",
-            "SizeName": "650 مل",
-            "Price": 95,
-            "Unit": "قارورة 650مل",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297388177866758.png",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "إسلام",
-            "SizeName": "قارورة",
-            "Price": 85,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "ماء الزهر",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
