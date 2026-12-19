@@ -4152,10 +4152,18 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "سائل عام",
+            "MarketName": "سائل 10ل لايف خزامة",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "",
+            "Price": 1280,
+            "Unit": "داو 10ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "سائل 10ل لايف عطر الألوفيرا",
+            "SizeName": "",
+            "Price": 1280,
+            "Unit": "داو 10ل",
             "ImagePath": "",
             "IsAvailable": true
           }
