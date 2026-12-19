@@ -4082,9 +4082,9 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عام",
+            "MarketName": "850 مل الأمبر",
             "SizeName": "",
-            "Price": 0,
+            "Price": 85,
             "Unit": "قارورة",
             "ImagePath": "",
             "IsAvailable": true
