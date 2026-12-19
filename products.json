@@ -5011,28 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "سردين",
-        "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "فيفا سردينا - زيت",
-            "SizeName": "زيت",
-            "Price": 155,
-            "Unit": "علبة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301056245997228.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "زيت",
-            "Price": 155,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "طماطم مصبرة (معلبة)",
         "Description": "رطل",
         "Variations": [
