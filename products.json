@@ -5027,44 +5027,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "كسكس (طعام)",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "سفينة",
-            "SizeName": "متوسط كلغ معلب",
-            "Price": 155,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "النخلة",
-            "SizeName": "10 كغ متوسط",
-            "Price": 1070,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "كغ",
-            "Price": 135,
-            "Unit": "كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "سيم طعامي",
-            "SizeName": "كغ معلب",
-            "Price": 155,
-            "Unit": "عبوة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300106466852833.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "عجائن",
         "Description": "رطل",
         "Variations": [
