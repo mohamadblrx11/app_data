@@ -5011,44 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "تونة",
-        "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "طماطم",
-            "Price": 65,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "زيت",
-            "Price": 65,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "طماطم فتات",
-            "Price": 65,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "زيت فتات",
-            "Price": 65,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "سردين",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
