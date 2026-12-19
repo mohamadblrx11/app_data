@@ -4995,28 +4995,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "مرغرين",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "مرغرين 250غ صول",
-            "SizeName": "مرغرين 250غ صول",
-            "Price": 115,
-            "Unit": "عبوة 250غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305097636642285.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "مرغرين 500غ صول",
-            "SizeName": "مرغرين 500غ صول",
-            "Price": 205,
-            "Unit": "عبوة 500غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300088894874234.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "جبن (فرماج)",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
