@@ -4976,28 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "قازوز",
-        "Description": "صور المنتجات على الفيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "أروى",
-            "SizeName": "1 ل",
-            "Price": 45,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "أروى",
-            "SizeName": "2 ل",
-            "Price": 85,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "المشروبات",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
