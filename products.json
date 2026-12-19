@@ -4995,36 +4995,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "سميد",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "خشن",
-            "SizeName": "2 كغ",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "متوسط",
-            "SizeName": "10 كغ",
-            "Price": 0,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "متوسط",
-            "SizeName": "25 كغ",
-            "Price": 0,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "عسيلة",
         "Description": "الطلب يكون 47 ساعة قبل الموعد",
         "Variations": [
