@@ -4976,20 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "خميرة حلويات (قاطو)",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "خميرة قاطو كميائية 10غ نوارة",
-            "SizeName": "خميرة قاطو كميائية 10غ نوارة",
-            "Price": 10,
-            "Unit": "كيس صغير 10غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305109205057993.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "خميرة خبز",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
