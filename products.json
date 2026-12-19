@@ -2455,9 +2455,17 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عام",
+            "MarketName": "سوبلي",
             "SizeName": "",
-            "Price": 265,
+            "Price": 195,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "بربر",
+            "SizeName": "",
+            "Price": 275,
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
