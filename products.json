@@ -5114,20 +5114,6 @@
     "Icon": "\uD83E\uDD5B",
     "Items": [
       {
-        "Name": "ميلكوسبراي",
-        "Description": "حليب مجفف علبة 500غ",
-        "Variations": [
-          {
-            "MarketName": "ميلكوسبراي",
-            "SizeName": "500غ",
-            "Price": 495,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "ميلغرو",
         "Description": "حليب مجفف علبة 500غ",
         "Variations": [
