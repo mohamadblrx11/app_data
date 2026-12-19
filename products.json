@@ -5011,60 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "أرز",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "مفور",
-            "Price": 140,
-            "Unit": "كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "أبيض",
-            "Price": 175,
-            "Unit": "كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "أوزيا",
-            "SizeName": "كلغ معلب مفور",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "أوزيا",
-            "SizeName": "500 غ مفور معلب",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "أوزيا",
-            "SizeName": "كلغ معلب أبيض",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "أوزيا",
-            "SizeName": "500 غ معلب أبيض",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "عدس",
         "Description": "عروضنا المميزة تجدونها على صفحة البورصة متاجر ومكاتب وشركات ذكية",
         "Variations": [
