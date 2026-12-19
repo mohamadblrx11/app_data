@@ -5011,36 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "عدس",
-        "Description": "عروضنا المميزة تجدونها على صفحة البورصة متاجر ومكاتب وشركات ذكية",
-        "Variations": [
-          {
-            "MarketName": "",
-            "SizeName": "ميزان",
-            "Price": 230,
-            "Unit": "كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "",
-            "SizeName": "500 غ معلب",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "",
-            "SizeName": "1 كغ معلب",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "لوبيا",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
