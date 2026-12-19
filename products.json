@@ -4976,38 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "سكر",
-        "Description": "الطلب 47 ساعة قبل موعد التسليم",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "كغ معلب",
-            "Price": 90,
-            "Unit": "كغ معلب",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "500غ",
-            "Price": 0,
-            "Unit": "500غ",
-            "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
-          },
-          {
-            "MarketName": "سيفيتال",
-            "SizeName": "كغ معلب",
-            "Price": 95,
-            "Unit": "كغ معلب",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297375846429303.png",
-            "IsAvailable": false,
-            "Stock": 0
-          }
-        ]
-      },
-      {
         "Name": "ملح الطعام",
         "Description": "الطلب 47 ساعة قبل موعد التسليم",
         "Variations": [
