@@ -2421,17 +2421,25 @@
         ]
       },
       {
-        "Name": "فرماج موندور 1.8 كغ",
+        "Name": "فرماج",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عبوة",
+            "MarketName": "فرماج موندور 1.8 كغ",
             "SizeName": "",
             "Price": 0,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
+          },
+          {
+            "MarketName": "نابولي 400غ",
+            "SizeName": "",
+            "Price": 195,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
