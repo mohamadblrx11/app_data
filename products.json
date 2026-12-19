@@ -4976,52 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "بيض",
-        "Description": "الطلب يكون 47 ساعة قبل موعد التسليم",
-        "Variations": [
-          {
-            "MarketName": "أحمر",
-            "SizeName": "بلاكة",
-            "Price": 530,
-            "Unit": "بلاكة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639292936863260349.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "أبيض",
-            "SizeName": "بلاكة",
-            "Price": 530,
-            "Unit": "بلاكة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300061939348822.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "بلدي (عرب)",
-            "SizeName": "بلاكة",
-            "Price": 980,
-            "Unit": "بلاكة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "بيض السمان 12 بيضة",
-            "SizeName": "12 بيضة",
-            "Price": 170,
-            "Unit": "عبوة 12 بيضة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "مستحقات توصيل البيض",
-            "SizeName": "مستحقات توصيل الصنف",
-            "Price": 50,
-            "Unit": "سلة مشتريات من البيض فقط",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "زيت المائدة",
         "Description": "2ل",
         "Variations": [
