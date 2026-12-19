@@ -4976,20 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "ملح الطعام",
-        "Description": "الطلب 47 ساعة قبل موعد التسليم",
-        "Variations": [
-          {
-            "MarketName": "لوطاية",
-            "SizeName": "كغ معلب",
-            "Price": 45,
-            "Unit": "كلغ معلب",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297379241713299.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "ماء معدني",
         "Description": "صور المنتجات على فيسبوك \"البانقا Elbenga\"",
         "Variations": [
