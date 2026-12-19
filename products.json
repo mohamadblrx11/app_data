@@ -5011,44 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "شاي",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "شاي ميزان",
-            "SizeName": "شاي ميزان",
-            "Price": 320,
-            "Unit": "وزنة 200غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "فردوس2",
-            "SizeName": "250 غ",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "البراد",
-            "SizeName": "250 غ",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "شاي 250غ القافلة1",
-            "SizeName": "شاي 250غ القافلة1",
-            "Price": 375,
-            "Unit": "عبوة 250غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "تونة",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
