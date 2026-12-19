@@ -5114,20 +5114,6 @@
     "Icon": "\uD83E\uDD5B",
     "Items": [
       {
-        "Name": "بورجو",
-        "Description": "حليب مجفف علبة 500غ",
-        "Variations": [
-          {
-            "MarketName": "بورجو",
-            "SizeName": "500 غ",
-            "Price": 465,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "صابون مسحوق 300غ ازيس مارساي",
         "Description": "غسل الملابس باليدين",
         "Variations": [
