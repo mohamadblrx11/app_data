@@ -5035,20 +5035,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "غسول يدين",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "",
-            "SizeName": "",
-            "Price": 0,
-            "Unit": "",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "صابون سائل للغسالة",
         "Description": "الطلب يكون 47 ساعة قبل الموعد / الصور على فيسبوك التطبيق \" i \"",
         "Variations": [
