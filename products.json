@@ -3475,9 +3475,25 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "5م وفاء",
+            "MarketName": "5م عام",
             "SizeName": "",
-            "Price": 100,
+            "Price": 110,
+            "Unit": "علية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "10م عام",
+            "SizeName": "",
+            "Price": 175,
+            "Unit": "علية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "10م وفاء",
+            "SizeName": "",
+            "Price": 175,
             "Unit": "علية",
             "ImagePath": "",
             "IsAvailable": true
