@@ -1676,10 +1676,18 @@
             "IsAvailable": true
           },
           {
+            "MarketName": "متوسط كلغ معلب سيم طعامي",
+            "SizeName": "",
+            "Price": 165,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "متوسط كيس 10كغ النخلة",
             "SizeName": "",
             "Price": 1080,
-            "Unit": "كغ",
+            "Unit": "كيس 10 كلغ",
             "ImagePath": "",
             "IsAvailable": true
           }
