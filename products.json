@@ -5011,44 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "قهوة مرحية",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "قهوة 1001",
-            "SizeName": "قهوة 1001",
-            "Price": 250,
-            "Unit": "عبوة 250غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "الثقة",
-            "SizeName": "250 غ",
-            "Price": 235,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "بوخاري",
-            "SizeName": "250 غ",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "أروما",
-            "SizeName": "250 غ",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "شاي",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
