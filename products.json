@@ -4138,10 +4138,34 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "قارورة صغيرة ازيس بريل",
+            "MarketName": "650 ملل ازيس بريل",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "قارورة",
+            "Price": 185,
+            "Unit": "قارورة صغيرة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "1250مل ازيس بريل",
+            "SizeName": "",
+            "Price": 335,
+            "Unit": "قارورة كبيرة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "3ل ازيس بريل",
+            "SizeName": "",
+            "Price": 735,
+            "Unit": "دلو صغير",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "1150مل فيكسل",
+            "SizeName": "",
+            "Price": 335,
+            "Unit": "قارورة كبيرة",
             "ImagePath": "",
             "IsAvailable": true
           }
