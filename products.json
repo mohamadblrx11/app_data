@@ -1674,6 +1674,14 @@
             "Unit": "كغ",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "متوسط كيس 10كغ النخلة",
+            "SizeName": "",
+            "Price": 1080,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
