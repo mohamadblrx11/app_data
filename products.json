@@ -5011,44 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "لوبيا",
-        "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "ميزان",
-            "SizeName": "ميزان بيضاء",
-            "Price": 375,
-            "Unit": "كلغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "ميزان",
-            "SizeName": "حمراء",
-            "Price": 340,
-            "Unit": "كلغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "",
-            "SizeName": "500 غ معلب",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "كلغ معلب",
-            "Price": 410,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "جلبانة يابسة",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
