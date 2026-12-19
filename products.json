@@ -5075,36 +5075,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "مشروبات غير غازية",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "دايلي جوي",
-            "SizeName": "125 مل",
-            "Price": 10,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "دايلي",
-            "SizeName": "20 سل",
-            "Price": 25,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "دايلي",
-            "SizeName": "1 ل",
-            "Price": 75,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "شكولاطة بأنواعها",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
