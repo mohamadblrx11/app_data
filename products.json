@@ -5011,52 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "فلون",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbengaف",
-        "Variations": [
-          {
-            "MarketName": "",
-            "SizeName": "حجم جديد",
-            "Price": 0,
-            "Unit": "",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "نوارة",
-            "SizeName": "شوكو",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "نوارة",
-            "SizeName": "فاني",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "نوارة",
-            "SizeName": "فراولة",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "نوارة",
-            "SizeName": "موز",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "حليب مجفف",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
