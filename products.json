@@ -2708,11 +2708,10 @@
           {
             "MarketName": "عبوة",
             "SizeName": "",
-            "Price": 0,
+            "Price": 395,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
