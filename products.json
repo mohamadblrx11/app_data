@@ -4976,52 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "المشروبات",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "مشروبات غير غازية - دايلي جوي",
-            "SizeName": "125 مل",
-            "Price": 10,
-            "Unit": "عبوة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301042240374001.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "مشروبات غير غازية - دايلي",
-            "SizeName": "20 سل",
-            "Price": 25,
-            "Unit": "عبوة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301045404648970.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "مشروبات غازية (صودا) - زعيم أناناس",
-            "SizeName": "1ل",
-            "Price": 65,
-            "Unit": "قارورة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297504446980336.png",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "زعيم برتقال",
-            "SizeName": "2ل",
-            "Price": 95,
-            "Unit": "قارورة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297503633944409.png",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "فرويتوس حضنة",
-            "SizeName": "1 ل",
-            "Price": 115,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "خل",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
