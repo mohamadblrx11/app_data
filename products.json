@@ -5011,52 +5011,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "حليب مجفف",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "ميلكوسبراي",
-            "SizeName": "500 غ",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "ميلغرو",
-            "SizeName": "500 غ",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "ميلغرو أكتفيا",
-            "SizeName": "500 غ",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "بورجو",
-            "SizeName": "500 غ",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "لويا",
-            "SizeName": "500 غ",
-            "Price": 0,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "قهوة مرحية",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
