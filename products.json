@@ -3489,9 +3489,17 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
+            "MarketName": "5م عام",
+            "SizeName": "",
+            "Price": 95,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "10م عام",
             "SizeName": "",
-            "Price": 100,
+            "Price": 175,
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
