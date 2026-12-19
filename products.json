@@ -5106,60 +5106,6 @@
     "Icon": "\uD83E\uDD5B",
     "Items": [
       {
-        "Name": "ورق المطبخ",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "للطهي - لين",
-            "SizeName": "5 م",
-            "Price": 95,
-            "Unit": "علبة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301046671385001.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "للطهي",
-            "SizeName": "10 م",
-            "Price": 175,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "ألمنيوم",
-            "SizeName": "5 م",
-            "Price": 105,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "ألمنيوم - وفاء",
-            "SizeName": "10 م",
-            "Price": 175,
-            "Unit": "علبة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301049264129496.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "شفاف",
-            "SizeName": "5 م",
-            "Price": 80,
-            "Unit": "علبة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "شفاف - وفاء",
-            "SizeName": "10 م",
-            "Price": 0,
-            "Unit": "علبة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301050118140711.png",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "عطور ومواد التجميل ومستلزمات النظافة الشخصية",
         "Description": "الطلب يكون 47 ساعة قبل الموعد",
         "Variations": [
