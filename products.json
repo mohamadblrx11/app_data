@@ -4995,20 +4995,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "حمص مرحي (كران)",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "عبوة",
-            "Price": 0,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "سميد",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
