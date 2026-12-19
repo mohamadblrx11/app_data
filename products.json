@@ -5240,20 +5240,6 @@
         ]
       },
       {
-        "Name": "شكولاطة للطلي 350غ أوبتيلا",
-        "Description": "شكولاطة طلي",
-        "Variations": [
-          {
-            "MarketName": "شكولاطة للطلي 350غ أوبتيلا",
-            "SizeName": "علبة 350غ",
-            "Price": 250,
-            "Unit": "علبة 350غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "شكولاطة مسحوق بوذرة 300غ تويسكو",
         "Description": "عبوة 300غ",
         "Variations": [
