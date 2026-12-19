@@ -4976,20 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "مايزينة (نشا)",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "مايزينة (نشا) 700غ المرجان",
-            "SizeName": "مايزينة (نشا) 700غ المرجان",
-            "Price": 135,
-            "Unit": "عبوة 700غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305106744003756.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "سكر ناعم (كلاصي)",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
