@@ -3311,6 +3311,14 @@
             "Unit": "وحدة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "350غ أوبتيلا",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
