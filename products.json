@@ -5130,48 +5130,6 @@
     "Icon": "\uD83E\uDD5B",
     "Items": [
       {
-        "Name": "صابون مسحوق 300غ ازيس مارساي",
-        "Description": "غسل الملابس باليدين",
-        "Variations": [
-          {
-            "MarketName": "صابون مسحوق 300غ ازيس مارساي",
-            "SizeName": "300غ",
-            "Price": 100,
-            "Unit": "كيس 300غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "صابون مسحوق 750غ ازيس ليمون",
-        "Description": "لغسل الملابس باليدين",
-        "Variations": [
-          {
-            "MarketName": "صابون مسحوق 750غ ازيس ليمون",
-            "SizeName": "750غ",
-            "Price": 240,
-            "Unit": "كيس 750غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "سائل غسول الأواني 3.1ل تست",
-        "Description": "دلو 3.1ل",
-        "Variations": [
-          {
-            "MarketName": "سائل غسول أواني 3.1ل تست",
-            "SizeName": "دلو 3.1ل",
-            "Price": 670,
-            "Unit": "دلو 3.1ل",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين",
         "Description": "استعمال واحد",
         "Variations": [
@@ -5180,20 +5138,6 @@
             "SizeName": "وحدة",
             "Price": 160,
             "Unit": "وحدة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
-        "Name": "صابون 750غ ازيس",
-        "Description": "صابون مسحوق بوذرة 750غ ازيس",
-        "Variations": [
-          {
-            "MarketName": "",
-            "SizeName": "750غ",
-            "Price": 245,
-            "Unit": "كيس",
             "ImagePath": "",
             "IsAvailable": true
           }
