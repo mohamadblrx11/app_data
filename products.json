@@ -5240,20 +5240,6 @@
         ]
       },
       {
-        "Name": "شكولاطة مسحوق بوذرة 300غ تويسكو",
-        "Description": "عبوة 300غ",
-        "Variations": [
-          {
-            "MarketName": "",
-            "SizeName": "عبوة 300غ",
-            "Price": 245,
-            "Unit": "عبوة 300غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين",
         "Description": "استعمال واحد",
         "Variations": [
