@@ -5137,22 +5137,7 @@
   {
     "CategoryName": "الحليب ومشتقاته",
     "Icon": "\uD83E\uDD5B",
-    "Items": [
-      {
-        "Name": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين",
-        "Description": "استعمال واحد",
-        "Variations": [
-          {
-            "MarketName": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين",
-            "SizeName": "وحدة",
-            "Price": 160,
-            "Unit": "وحدة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      }
-    ]
+    "Items": []
   },
   {
     "CategoryName": "قصابة",
