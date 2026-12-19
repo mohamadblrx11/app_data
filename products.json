@@ -5035,28 +5035,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "شمبوان",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "فينوس",
-            "SizeName": "2 في 1",
-            "Price": 125,
-            "Unit": "قارورة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300100009880357.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "فينوس",
-            "SizeName": "3 في 1",
-            "Price": 125,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "صابون جلد",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
