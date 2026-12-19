@@ -4247,7 +4247,23 @@
           {
             "MarketName": "300غ تست",
             "SizeName": "",
-            "Price": 0,
+            "Price": 95,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "300غ ازيس",
+            "SizeName": "",
+            "Price": 95,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "750غ ازيس",
+            "SizeName": "",
+            "Price": 245,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
