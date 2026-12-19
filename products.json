@@ -4976,28 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "ماء الزهر",
-        "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "ماء الزهر الزينة",
-            "SizeName": "750 ملل",
-            "Price": 85,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "الأنوار",
-            "SizeName": "قارورة",
-            "Price": 70,
-            "Unit": "قارورة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639297393580880701.png",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "ماء الورد",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
