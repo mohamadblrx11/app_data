@@ -3293,11 +3293,10 @@
           {
             "MarketName": "تويسكو",
             "SizeName": "",
-            "Price": 0,
+            "Price": 350,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
