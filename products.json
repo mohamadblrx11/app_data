@@ -4976,52 +4976,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "خميرة خبز",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "خميرة خبز 125 صاف",
-            "SizeName": "خميرة خبز 125 صاف",
-            "Price": 165,
-            "Unit": "عبوة 125غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305099491069958.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "خميرة خبز 500غ صاف",
-            "SizeName": "خميرة خبز 500غ صاف",
-            "Price": 395,
-            "Unit": "عبوة 500غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305100612840719.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "النسر Aigle",
-            "SizeName": "قطعة",
-            "Price": 370,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "صاف",
-            "SizeName": "500غ",
-            "Price": 405,
-            "Unit": "عبوة",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "خميرة خبز VEGA",
-            "SizeName": "خميرة خبز 125غ فيقا زرقاء اللون",
-            "Price": 165,
-            "Unit": "عبوة 125غ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "فرينة",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
