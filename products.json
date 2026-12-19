@@ -2658,20 +2658,18 @@
           {
             "MarketName": "آقل",
             "SizeName": "",
-            "Price": 0,
+            "Price": 145,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "فيفا",
             "SizeName": "",
-            "Price": 0,
+            "Price": 145,
             "Unit": "عبوة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
