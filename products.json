@@ -5067,20 +5067,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "قريزيل",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "قريزيل الأمير 850 مل",
-            "SizeName": "قريزيل الأمير 850 مل",
-            "Price": 95,
-            "Unit": "قارورة عادية",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305129137812547.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "جافيل",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
