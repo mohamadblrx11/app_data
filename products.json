@@ -4995,44 +4995,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "فرينة",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "فرينة سفينة كغ معلب",
-            "SizeName": "فرينة سفينة كغ معلب",
-            "Price": 65,
-            "Unit": "عبوة كغ معلب",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305103247804253.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "فرينة سفينة 5كغ",
-            "SizeName": "فرينة سفينة 5كغ",
-            "Price": 335,
-            "Unit": "عبوة 5كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "فرينة 10 كغ سفينة",
-            "SizeName": "فرينة 10 كغ سفينة",
-            "Price": 630,
-            "Unit": "كيس 10كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "25 كغ",
-            "Price": 0,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "حمص مرحي (كران)",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
