@@ -5067,53 +5067,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "غسول أواني",
-        "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "ازيس بريل",
-            "SizeName": "650 مل",
-            "Price": 185,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
-          },
-          {
-            "MarketName": "ازيس بريل",
-            "SizeName": "3 ل",
-            "Price": 725,
-            "Unit": "دلو",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300108180409330.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "بنقو",
-            "SizeName": "650 مل",
-            "Price": 0,
-            "Unit": "",
-            "ImagePath": "",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "فيكسل",
-            "SizeName": "1150 مل",
-            "Price": 315,
-            "Unit": "قارورة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300791464361177.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "غسول أواني بريل 1250 ملل",
-            "SizeName": "غسول أواني بريل 1250 ملل",
-            "Price": 335,
-            "Unit": "قارورة",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "قريزيل",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
