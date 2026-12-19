@@ -5075,44 +5075,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "صابون مسحوق للغسيل",
-        "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "تست",
-            "SizeName": "300 غ",
-            "Price": 100,
-            "Unit": "كيس",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301029606405990.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "ازيس كولد 5 في 1",
-            "SizeName": "300 غ",
-            "Price": 100,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "تست",
-            "SizeName": "750 غ",
-            "Price": 0,
-            "Unit": "كيس",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301028975238433.png",
-            "IsAvailable": false
-          },
-          {
-            "MarketName": "ازيس ليمون",
-            "SizeName": "750 غ",
-            "Price": 0,
-            "Unit": "كيس",
-            "ImagePath": "",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "مادلين",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
