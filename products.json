@@ -4995,44 +4995,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "عسيلة",
-        "Description": "الطلب يكون 47 ساعة قبل الموعد",
-        "Variations": [
-          {
-            "MarketName": "عام",
-            "SizeName": "500 غ",
-            "Price": 105,
-            "Unit": "عبوة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639304248539189770.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عام",
-            "SizeName": "1 كغ",
-            "Price": 185,
-            "Unit": "عبوة",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305089352594946.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عسيلة 500غ المرجان",
-            "SizeName": "عسيلة 500غ المرجان",
-            "Price": 105,
-            "Unit": "عبوة 500غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305089791261104.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "عسيلة 1كغ المرجان",
-            "SizeName": "عسيلة 1كغ المرجان",
-            "Price": 185,
-            "Unit": "عبوة كغ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305090203370107.png",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "مربى",
         "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
         "Variations": [
