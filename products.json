@@ -5198,20 +5198,6 @@
         ]
       },
       {
-        "Name": "سكر 5 كغ",
-        "Description": "كيس 5 كغ",
-        "Variations": [
-          {
-            "MarketName": "سكر 5 كغ سيفيتال",
-            "SizeName": "كيس 5كغ",
-            "Price": 455,
-            "Unit": "كيس 5كغ",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "سائل غسول الأواني 3.1ل تست",
         "Description": "دلو 3.1ل",
         "Variations": [
