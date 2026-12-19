@@ -1704,12 +1704,37 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "كغ معلب عام",
+            "MarketName": "كغ معلب سفينة",
             "SizeName": "",
-            "Price": 70,
+            "Price": 65,
             "Unit": "كغ",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "5كغ سفينة",
+            "SizeName": "",
+            "Price": 335,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "10كغ سفينة",
+            "SizeName": "",
+            "Price": 630,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "25كغ عام",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
