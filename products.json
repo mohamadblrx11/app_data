@@ -5114,44 +5114,6 @@
     "Icon": "\uD83E\uDD5B",
     "Items": [
       {
-        "Name": "عطور ومواد التجميل ومستلزمات النظافة الشخصية",
-        "Description": "الطلب يكون 47 ساعة قبل الموعد",
-        "Variations": [
-          {
-            "MarketName": "اضغط هنا لتحديد الصنف",
-            "SizeName": "اضغط هنا لتحديد العلامة التجارية مع الحجم",
-            "Price": 6658538.98,
-            "Unit": "واتساب الطلب والشكاوي",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "مستحقات التوصيل والتحصيل",
-            "SizeName": "فرع مواد التجميل والعطور ومستلزمات النظافة الشخصية",
-            "Price": 90,
-            "Unit": "سلة مشترياتك من جناح قسم العطور ومواد التجميل والنظافة الشخصية",
-            "ImagePath": "",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "جال دوش",
-            "SizeName": " DERMOmed - أرغان",
-            "Price": 95,
-            "Unit": "قارورة 250 مل",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300789169336070.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "BiC Comfort 2",
-            "SizeName": "شفرات حلاقة استعمال مؤقت",
-            "Price": 0,
-            "Unit": "علبة 5 وحدات",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639301026827595711.png",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "مواد التنظيف والصيانة المنزلية",
         "Description": "لا تبخلوا بمتابعة صفحة البورصة متاجر ومكاتب وشركات ذكية والإعجاب بها مع التعليق",
         "Variations": [
