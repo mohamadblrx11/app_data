@@ -5043,28 +5043,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "صابون سائل للغسالة",
-        "Description": "الطلب يكون 47 ساعة قبل الموعد / الصور على فيسبوك التطبيق \" i \"",
-        "Variations": [
-          {
-            "MarketName": "غسول للغسالة لايف 10ل - عطر الألوفيرا",
-            "SizeName": "غسول للغسالة لايف 10ل - عطر الألوفيرا",
-            "Price": 1250,
-            "Unit": "دلو 10ل",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639300735962118582.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "سائل غسالة لايف 10ل عطر خزامة",
-            "SizeName": "سائل غسالة لايف 10ل عطر خزامة",
-            "Price": 1250,
-            "Unit": "دلو 10ل",
-            "ImagePath": "",
-            "IsAvailable": true
-          }
-        ]
-      },
-      {
         "Name": "غسول أواني",
         "Description": "البطاقة ** على فيسبوك: البانقا Elbenga",
         "Variations": [
