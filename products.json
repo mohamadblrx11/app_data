@@ -3631,6 +3631,15 @@
             "Unit": "وحدة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين (استعمال مؤقت)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
