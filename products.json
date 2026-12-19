@@ -4995,28 +4995,6 @@
     "Icon": "\uD83D\uDECD",
     "Items": [
       {
-        "Name": "مربى",
-        "Description": "صور منتجاتنا على فيسبوك: البانقا Elbenga",
-        "Variations": [
-          {
-            "MarketName": "مربى 500غ مشمش تلواز",
-            "SizeName": "مربى 500غ مشمش تلواز",
-            "Price": 155,
-            "Unit": "عبوة 500غ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305093783941836.png",
-            "IsAvailable": true
-          },
-          {
-            "MarketName": "مربى 1كغ مشمش تلواز",
-            "SizeName": "مربى 1كغ مشمش تلواز",
-            "Price": 0,
-            "Unit": "عبوة كغ",
-            "ImagePath": "https://cdn.jsdelivr.net/gh/mohamadblrx11/app_data@main/images/img_639305094655371551.png",
-            "IsAvailable": false
-          }
-        ]
-      },
-      {
         "Name": "مرغرين",
         "Description": "صور سلعنا على فيسبوك: البانقا Elbenga",
         "Variations": [
