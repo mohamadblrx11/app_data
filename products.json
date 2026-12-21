@@ -5319,6 +5319,21 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "الحليب ومشتقاته",
+        "Description": "حليب / ألبان / أجبان / غيرها",
+        "Variations": [
+          {
+            "MarketName": "حليب مقنن كيس 1ل",
+            "SizeName": "",
+            "Price": 25,
+            "Unit": "كيس لتر",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
