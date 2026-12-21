@@ -9645,13 +9645,13 @@
         ]
       },
       {
-        "Name": "مادلين 21 الشروق",
+        "Name": "مادلين",
         "Description": "اكتب 12 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "21 - 12ك / ح",
+            "MarketName": "الشروق عائلي - 12ك / مح",
             "SizeName": "",
-            "Price": 97.5,
+            "Price": 97,
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
