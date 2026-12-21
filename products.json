@@ -11635,10 +11635,10 @@
         "Description": "حدد النوع والكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "مسعد / ح",
+            "MarketName": "مسعد / مح",
             "SizeName": "",
-            "Price": 108.5,
-            "Unit": "اكتب 02 ومضاعفاتها بالكمية",
+            "Price": 105,
+            "Unit": "دلو/اكتب 02 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
