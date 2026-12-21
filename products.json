@@ -12535,6 +12535,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مشروبات",
+        "Description": "اكتب 06 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "الطازج 1.25ل - 6ق / مح",
+            "SizeName": "",
+            "Price": 127.5,
+            "Unit": "قارورة (اكتب 06 ومضاعفاتها بالكمية)",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
