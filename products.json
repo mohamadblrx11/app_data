@@ -8369,10 +8369,10 @@
         "Description": "اكتب 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "سفينة متوسط كغ معلب 10ع / قب",
+            "MarketName": "سفينة متوسط كغ معلب 10ع / مح",
             "SizeName": "",
-            "Price": 153,
-            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "Price": 148,
+            "Unit": "عبوة / اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
