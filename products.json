@@ -5274,7 +5274,7 @@
           {
             "MarketName": "ماء 1.5 ل",
             "SizeName": "",
-            "Price": 0,
+            "Price": 45,
             "Unit": "قارورة 1.5ل",
             "ImagePath": "",
             "IsAvailable": true
@@ -5296,8 +5296,8 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "ماء 06 ل",
-            "SizeName": "ماء فيشي",
+            "MarketName": "ماء فيشي",
+            "SizeName": "",
             "Price": 0,
             "Unit": "دلو 06 ل",
             "ImagePath": "",
