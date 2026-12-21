@@ -3349,13 +3349,12 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "900غ أمين",
+            "MarketName": "كلاكو (كيس)",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "",
+            "Price": 295,
+            "Unit": "كيس",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
