@@ -5332,6 +5332,24 @@
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
+          },
+          {
+            "MarketName": "حليب بقرة كيس 1ل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس لتر",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "لبن كيس 1ل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس لتر",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       }
