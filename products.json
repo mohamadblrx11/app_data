@@ -5396,6 +5396,20 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "عطور ومواد التجميل",
+        "Description": "قيد الإنشاء",
+        "Variations": [
+          {
+            "MarketName": "قيد الإنشاء",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
