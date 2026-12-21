@@ -1245,13 +1245,12 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "حضنة",
+            "MarketName": "مسعد",
             "SizeName": "",
-            "Price": 0,
+            "Price": 115,
             "Unit": "دلو",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
