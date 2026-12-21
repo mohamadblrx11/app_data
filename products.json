@@ -5270,6 +5270,39 @@
             "Unit": "قارورة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "ماء 1.5 ل",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "قارورة 1.5ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماء 05 ل",
+            "SizeName": "",
+            "Price": 105,
+            "Unit": "دلو 05 ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماء 06 ل",
+            "SizeName": "",
+            "Price": 115,
+            "Unit": "دلو 06 ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماء 06 ل",
+            "SizeName": "ماء فيشي",
+            "Price": 0,
+            "Unit": "دلو 06 ل",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
