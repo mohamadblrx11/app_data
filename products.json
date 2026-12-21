@@ -2953,14 +2953,22 @@
         ]
       },
       {
-        "Name": "قاطو تانغو",
+        "Name": "قاطو",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "شوكو علبة",
+            "MarketName": "تانغو شوكو علبة",
             "SizeName": "",
             "Price": 135,
             "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماكسن علبة 15ق",
+            "SizeName": "",
+            "Price": 185,
+            "Unit": "علبة 15 قطعة",
             "ImagePath": "",
             "IsAvailable": true
           }
