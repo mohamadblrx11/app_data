@@ -1225,19 +1225,18 @@
           {
             "MarketName": "عام",
             "SizeName": "",
-            "Price": 115,
+            "Price": 105,
             "Unit": "دلو",
             "ImagePath": "",
             "IsAvailable": true
           },
           {
-            "MarketName": "منصورة",
+            "MarketName": "مسعد",
             "SizeName": "",
-            "Price": 0,
+            "Price": 115,
             "Unit": "دلو",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
