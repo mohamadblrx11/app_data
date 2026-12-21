@@ -5366,6 +5366,21 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "القصابة",
+        "Description": "لحوم حمراء وبيضاء وبيض وكاشير وما إلى ذلك",
+        "Variations": [
+          {
+            "MarketName": "بيض أحمر",
+            "SizeName": "",
+            "Price": 525,
+            "Unit": "بلاكة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
