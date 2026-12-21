@@ -4075,9 +4075,9 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "دادا 03",
+            "MarketName": "دادا 04",
             "SizeName": "",
-            "Price": 0,
+            "Price": 495,
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
