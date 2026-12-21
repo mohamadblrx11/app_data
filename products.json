@@ -4280,6 +4280,14 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
+            "MarketName": "ناصح",
+            "SizeName": "",
+            "Price": 75,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "قارورة الأمير خزامة",
             "SizeName": "",
             "Price": 0,
