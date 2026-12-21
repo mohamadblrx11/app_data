@@ -1719,11 +1719,10 @@
           {
             "MarketName": "متوسط كلغ معلب البركة",
             "SizeName": "",
-            "Price": 0,
+            "Price": 159,
             "Unit": "عبوة 01 كلغ",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
