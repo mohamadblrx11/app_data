@@ -8237,9 +8237,9 @@
         "Description": "حدد الكمية المطلوبة",
         "Variations": [
           {
-            "MarketName": "ميزان كغ - 10ك / قب",
+            "MarketName": "ميزان كغ - 10ك / مح",
             "SizeName": "",
-            "Price": 213,
+            "Price": 210,
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
