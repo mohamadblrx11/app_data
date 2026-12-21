@@ -3386,7 +3386,15 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "900غ كبريس",
+            "MarketName": "نابوليتانو (كيس)",
+            "SizeName": "",
+            "Price": 295,
+            "Unit": "كيس",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "كبريس (كيس)",
             "SizeName": "",
             "Price": 645,
             "Unit": "كيس",
