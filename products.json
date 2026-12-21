@@ -5272,6 +5272,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مشروبات غازية",
+        "Description": "كل الأنواع والأذواق المتوفرة",
+        "Variations": [
+          {
+            "MarketName": "حيوية تيانتي",
+            "SizeName": "",
+            "Price": 80,
+            "Unit": "قارورة 0.5ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
