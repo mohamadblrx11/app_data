@@ -10365,10 +10365,18 @@
         "Description": "اختر النوع والطول",
         "Variations": [
           {
-            "MarketName": "ورق ألمنيوم وفاء 10م (اكتب 10 ومضاعفاتها بالكمية)",
+            "MarketName": "وفاء 5م - 35ع / مح",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "علبة 10 م",
+            "Price": 93,
+            "Unit": "علبة / اكتب 35 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "وفاء 10م - 35ع / مح",
+            "SizeName": "",
+            "Price": 165,
+            "Unit": "علبة / اكتب 35 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
