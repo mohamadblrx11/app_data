@@ -2934,8 +2934,7 @@
             "Price": 125,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
