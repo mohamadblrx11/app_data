@@ -1799,6 +1799,15 @@
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
+          },
+          {
+            "MarketName": "متوسظ كيس 10 كلغ سفينة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "كيس 10 كغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
