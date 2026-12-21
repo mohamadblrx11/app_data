@@ -1311,6 +1311,24 @@
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
+          },
+          {
+            "MarketName": "عافية",
+            "SizeName": "",
+            "Price": 650,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "أوليور",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "دلو",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
