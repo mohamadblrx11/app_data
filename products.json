@@ -2618,6 +2618,38 @@
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "أروما",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "أروما",
+            "SizeName": "بوخاري",
+            "Price": 250,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "نزيار",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "الثقة",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
