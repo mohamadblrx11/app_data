@@ -10177,14 +10177,14 @@
         ]
       },
       {
-        "Name": "العلك (وحدة)",
-        "Description": "اكتب 1 ومضاعفاته بالكمية",
+        "Name": "علك",
+        "Description": "حدد النوع والذوق",
         "Variations": [
           {
-            "MarketName": "العلك (وحدة)",
+            "MarketName": "كلاكو (كيس) - 12ك / مح",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 01 ومضاعفاته بالكمية",
+            "Price": 280,
+            "Unit": "كيس / اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
