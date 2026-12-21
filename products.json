@@ -5381,6 +5381,21 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "خضر وفواكه",
+        "Description": "قيد الإنشاء",
+        "Variations": [
+          {
+            "MarketName": "قيد الإنشاء",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
