@@ -5499,6 +5499,21 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "التوصيل وشروط الطلب",
+        "Description": "قيد الإنشاء",
+        "Variations": [
+          {
+            "MarketName": "قيد الإنشاء",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
