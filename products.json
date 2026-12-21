@@ -5470,6 +5470,20 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "الأرز و",
+        "Description": "قيد الإنشاء",
+        "Variations": [
+          {
+            "MarketName": "قيد الإنشاء",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
