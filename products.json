@@ -3871,7 +3871,8 @@
             "Price": 0,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
