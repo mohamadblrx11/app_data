@@ -5258,7 +5258,22 @@
   {
     "CategoryName": "سوبيرات البانقا",
     "Icon": "\uD83E\uDD5B",
-    "Items": []
+    "Items": [
+      {
+        "Name": "مشروبات",
+        "Description": "ماء / حليب / أخرى مختلفة",
+        "Variations": [
+          {
+            "MarketName": "ماء 0.5 ل",
+            "SizeName": "",
+            "Price": 20,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
+      }
+    ]
   },
   {
     "CategoryName": "قصابة",
