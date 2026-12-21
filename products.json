@@ -11763,10 +11763,10 @@
         "Description": "اكتب 12 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "رويبة لتر",
+            "MarketName": "فروي قارورة لتر - 6ق / مح",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "Price": 100,
+            "Unit": "قارورة / اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
