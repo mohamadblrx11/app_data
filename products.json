@@ -3886,7 +3886,8 @@
             "Price": 0,
             "Unit": "وحدة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           },
           {
             "MarketName": "عودان صغيرة عام",
@@ -3894,7 +3895,8 @@
             "Price": 0,
             "Unit": "علبة",
             "ImagePath": "",
-            "IsAvailable": true
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
