@@ -5410,6 +5410,21 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مواد النظافة والصيانة المنزلية",
+        "Description": "قيد الإنشاء",
+        "Variations": [
+          {
+            "MarketName": "قيد الإنشاء",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          }
+        ]
       }
     ]
   },
