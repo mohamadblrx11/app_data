@@ -12543,10 +12543,10 @@
         "Description": "كيس",
         "Variations": [
           {
-            "MarketName": "10ك / ح",
+            "MarketName": "10ك / مح",
             "SizeName": "",
             "Price": 275,
-            "Unit": "اكتب 10 ومضاعفاتها بالكمية",
+            "Unit": "كيس / اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
