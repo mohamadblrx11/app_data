@@ -1353,6 +1353,14 @@
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
+          },
+          {
+            "MarketName": "عافية",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "قارورة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
