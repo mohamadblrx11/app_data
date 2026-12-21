@@ -3489,6 +3489,22 @@
             "Unit": "قارورة 33 سل",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "الطازج قارورة 1.25ل المتاح",
+            "SizeName": "",
+            "Price": 135,
+            "Unit": "قارورة 1.25ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "رامي قارورة 1.25ل المتاح",
+            "SizeName": "",
+            "Price": 135,
+            "Unit": "قارورة 1.25ل",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
