@@ -1715,6 +1715,15 @@
             "Unit": "كيس 10 كلغ",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "متوسط كلغ معلب البركة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "عبوة 01 كلغ",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
