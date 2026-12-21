@@ -4314,10 +4314,10 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "قارورة عام",
+            "MarketName": "دلو صغير عام",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "",
+            "Price": 390,
+            "Unit": "دلو صغير",
             "ImagePath": "",
             "IsAvailable": true
           }
