@@ -3531,7 +3531,7 @@
           {
             "MarketName": "5م عام",
             "SizeName": "",
-            "Price": 110,
+            "Price": 95,
             "Unit": "علية",
             "ImagePath": "",
             "IsAvailable": true
@@ -3539,7 +3539,15 @@
           {
             "MarketName": "10م عام",
             "SizeName": "",
-            "Price": 175,
+            "Price": 168,
+            "Unit": "علية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "05م وفاء",
+            "SizeName": "",
+            "Price": 97,
             "Unit": "علية",
             "ImagePath": "",
             "IsAvailable": true
