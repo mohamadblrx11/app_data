@@ -5352,6 +5352,20 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "العشاب",
+        "Description": "توابل وبهارات وغير ذلك",
+        "Variations": [
+          {
+            "MarketName": "عسل سدر 250غ",
+            "SizeName": "",
+            "Price": 1450,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
