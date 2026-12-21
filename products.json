@@ -1925,6 +1925,14 @@
             "Unit": "رطل",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "رطل البركة",
+            "SizeName": "",
+            "Price": 80,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
