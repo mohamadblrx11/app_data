@@ -11989,9 +11989,17 @@
         ]
       },
       {
-        "Name": "شريعة 1ل أورنجينا",
+        "Name": "شريعة 1ل",
         "Description": "اكتب 06 ومضاعفاتها بالكمية",
         "Variations": [
+          {
+            "MarketName": "شريعة 1ل",
+            "SizeName": "",
+            "Price": 62.5,
+            "Unit": "اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
           {
             "MarketName": "شريعة 1ل أورنجينا",
             "SizeName": "",
