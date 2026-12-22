@@ -3518,6 +3518,22 @@
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "شكومي بالحليب",
+            "SizeName": "",
+            "Price": 95,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماكسن كوكاو",
+            "SizeName": "",
+            "Price": 120,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
