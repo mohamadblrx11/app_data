@@ -12419,10 +12419,18 @@
         "Description": "حدد النوع",
         "Variations": [
           {
-            "MarketName": "حضنة 6ل (اكتب 02 ومضاعفاتها بالكمية)",
+            "MarketName": "عام 6ل - 02د / قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 02 ومضاعفاتها بالكمية",
+            "Price": 100,
+            "Unit": "دلو / اكتب 02 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "أيريس 6ل - 02د / قب",
+            "SizeName": "",
+            "Price": 100,
+            "Unit": "دلو / اكتب 02 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
