@@ -2971,13 +2971,13 @@
         ]
       },
       {
-        "Name": "سكر كلاصي 700غ",
+        "Name": "سكر كلاصي 500غ",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
             "MarketName": "المرجان",
             "SizeName": "",
-            "Price": 133,
+            "Price": 135,
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
