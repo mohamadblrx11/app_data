@@ -1723,6 +1723,22 @@
             "Unit": "عبوة 01 كلغ",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "خشين كلغ معلب البركة",
+            "SizeName": "",
+            "Price": 165,
+            "Unit": "عبوة 01 كلغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "رقيق كلغ معلب البركة",
+            "SizeName": "",
+            "Price": 165,
+            "Unit": "عبوة 01 كلغ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
