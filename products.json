@@ -10135,13 +10135,13 @@
         ]
       },
       {
-        "Name": "مايونيز 300غ",
-        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Name": "مايونيز",
+        "Description": "حدد الكمية المطلوبة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "مايونيز 300غ",
+            "MarketName": "صغيرة لوسيور",
             "SizeName": "",
-            "Price": 0,
+            "Price": 205,
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
