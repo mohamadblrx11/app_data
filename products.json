@@ -1899,6 +1899,31 @@
             "Unit": "رطل",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "رطل البركة",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
+          },
+          {
+            "MarketName": "رطل النخلة",
+            "SizeName": "",
+            "Price": 65,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "رطل سيرينا",
+            "SizeName": "",
+            "Price": 70,
+            "Unit": "رطل",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
