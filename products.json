@@ -4449,10 +4449,18 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "ناصح",
+            "MarketName": "750 ملل ناصح ممتاز",
             "SizeName": "",
             "Price": 75,
-            "Unit": "قارورة",
+            "Unit": "قارورة ممتازة 750 مل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "1ل الأمير ممتاز",
+            "SizeName": "",
+            "Price": 125,
+            "Unit": "قارورة ممتازة 1ل",
             "ImagePath": "",
             "IsAvailable": true
           },
