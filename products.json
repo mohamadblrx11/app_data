@@ -2293,7 +2293,7 @@
           {
             "MarketName": "عام",
             "SizeName": "",
-            "Price": 70,
+            "Price": 65,
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
@@ -2310,6 +2310,14 @@
             "MarketName": "مارتون",
             "SizeName": "",
             "Price": 125,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "فيفا",
+            "SizeName": "",
+            "Price": 65,
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
