@@ -3534,6 +3534,14 @@
             "Unit": "علبة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "ماكسن لوز",
+            "SizeName": "",
+            "Price": 165,
+            "Unit": "علبة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
