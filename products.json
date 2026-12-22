@@ -4615,6 +4615,14 @@
             "Unit": "عبوة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "850غ ازيس",
+            "SizeName": "",
+            "Price": 235,
+            "Unit": "عبوة 850غ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
