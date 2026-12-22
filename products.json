@@ -1743,11 +1743,11 @@
         ]
       },
       {
-        "Name": "دشيشة",
+        "Name": "أنواع الطحين",
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "ميزان (كغ) خشينة",
+            "MarketName": "دشيشة خشينة ميزان (كغ)",
             "SizeName": "",
             "Price": 125,
             "Unit": "كغ",
@@ -1755,9 +1755,17 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "ميزان (كغ) متوسطة",
+            "MarketName": "دشيشة متوسطة ميزان (كغ)",
             "SizeName": "",
             "Price": 125,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "فريك ميزان (كغ)",
+            "SizeName": "",
+            "Price": 330,
             "Unit": "كغ",
             "ImagePath": "",
             "IsAvailable": true
