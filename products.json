@@ -4725,13 +4725,12 @@
         "Description": "أضف الكمية المطلوبة للسلة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "عام",
+            "MarketName": "عادي عام",
             "SizeName": "",
-            "Price": 0,
+            "Price": 70,
             "Unit": "وحدة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           }
         ]
       },
