@@ -1903,11 +1903,10 @@
           {
             "MarketName": "رطل البركة",
             "SizeName": "",
-            "Price": 0,
+            "Price": 80,
             "Unit": "رطل",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "رطل النخلة",
