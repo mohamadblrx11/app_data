@@ -2633,6 +2633,14 @@
             "Unit": "وزنة 250غ",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "البراد (وزنة 250غ)",
+            "SizeName": "",
+            "Price": 365,
+            "Unit": "وزنة 250غ",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
