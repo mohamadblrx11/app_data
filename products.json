@@ -10443,14 +10443,30 @@
         ]
       },
       {
-        "Name": "قفريط أحسن بيمو (علبة)",
+        "Name": "قفريط",
         "Description": "اكتب 36 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "قفريط أحسن بيمو شوكو (علبة)",
+            "MarketName": "أحسن بيمو شوكو 36ق - 20ع / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 123,
             "Unit": "اكتب 36 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماكسن وايفر شوكو 00ق - 24ع / قب",
+            "SizeName": "",
+            "Price": 143,
+            "Unit": "اكتب 24 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "دوبل ميكس شوكو 00ق - 20ع / قب",
+            "SizeName": "",
+            "Price": 123,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
