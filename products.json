@@ -3901,6 +3901,14 @@
             "ImagePath": "",
             "IsAvailable": false,
             "Stock": 0
+          },
+          {
+            "MarketName": "شفرة حلاقة بيق كونفورت (استعمال مؤقت)",
+            "SizeName": "",
+            "Price": 105,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
