@@ -3894,13 +3894,12 @@
             "Stock": 0
           },
           {
-            "MarketName": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين (استعمال مؤقت)",
+            "MarketName": "شفرة حلاقة بيق بان صفراء (استعمال مؤقت)",
             "SizeName": "",
-            "Price": 0,
+            "Price": 45,
             "Unit": "وحدة",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "شفرة حلاقة بيق كونفورت (استعمال مؤقت)",
@@ -3909,6 +3908,15 @@
             "Unit": "وحدة",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "شفرة حلاقة مزدوجة برفكت كونفورت شفرتين (استعمال مؤقت)",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "وحدة",
+            "ImagePath": "",
+            "IsAvailable": false,
+            "Stock": 0
           }
         ]
       },
