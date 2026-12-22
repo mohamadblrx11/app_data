@@ -1485,9 +1485,17 @@
             "IsAvailable": true
           },
           {
+            "MarketName": "كلغ معلب سيفيتال",
+            "SizeName": "",
+            "Price": 90,
+            "Unit": "كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "كلغ معلب كريستال",
             "SizeName": "",
-            "Price": 95,
+            "Price": 90,
             "Unit": "كغ",
             "ImagePath": "",
             "IsAvailable": true
