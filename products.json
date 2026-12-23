@@ -11421,9 +11421,9 @@
             "IsAvailable": true
           },
           {
-            "MarketName": "شفرات استعمال واحد بيك صفراء (اكتب 5 ومضاعفاتها بالكمية)",
+            "MarketName": "استعمال مؤقت بيك بان صفراء - 5و / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 36.6,
             "Unit": "اكتب 05 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
@@ -11433,6 +11433,14 @@
             "SizeName": "",
             "Price": 0,
             "Unit": "اكتب 05 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "استعمال مؤقت بيك كونفورت خضراء - 09ق / قب",
+            "SizeName": "",
+            "Price": 97,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
