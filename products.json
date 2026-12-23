@@ -11199,7 +11199,7 @@
         ]
       },
       {
-        "Name": "كاوكاو مقشر مالح وعادي (250غ)",
+        "Name": "كاوكاو مقشر (وزنة 250غ)",
         "Description": "اكتب 20 ومضاعفاتها بالكمية",
         "Variations": [
           {
@@ -11215,6 +11215,14 @@
             "SizeName": "",
             "Price": 120,
             "Unit": "اكتب 14 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "عادي 00ك / قب",
+            "SizeName": "",
+            "Price": 127.5,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
