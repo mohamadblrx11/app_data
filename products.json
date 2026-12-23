@@ -11451,18 +11451,18 @@
         "Description": "اخترع النوع",
         "Variations": [
           {
-            "MarketName": "شمبوان 2 في 1 فينوس 20ق / ح",
+            "MarketName": "شمبوان 2 في 1 فينوس 20ق / قب",
             "SizeName": "",
-            "Price": 119.5,
+            "Price": 119,
             "Unit": "قارورة اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           },
           {
-            "MarketName": "شمبوان 3 في 1 فينوس (اكتب 12 ومضاعفاتها بالكمية)",
+            "MarketName": "شمبوان 3 في 1 فينوس",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "عبوة",
+            "Price": 115,
+            "Unit": "قلرورة",
             "ImagePath": "",
             "IsAvailable": true
           },
