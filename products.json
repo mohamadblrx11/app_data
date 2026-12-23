@@ -8911,7 +8911,7 @@
         ]
       },
       {
-        "Name": "فرينة / سميد (كغ)",
+        "Name": "أرز وطحين",
         "Description": "اكتب 02 أو 10 ومضاعفاتها بالكمية",
         "Variations": [
           {
@@ -8926,6 +8926,14 @@
             "MarketName": "سميد متوسظ كيس 10 كلغ سفينة",
             "SizeName": "",
             "Price": 0,
+            "Unit": "اكتب 02 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "فريك ميزان (كغ) 10ك / قب",
+            "SizeName": "",
+            "Price": 320,
             "Unit": "اكتب 02 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
