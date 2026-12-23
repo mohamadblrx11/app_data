@@ -10615,14 +10615,22 @@
         ]
       },
       {
-        "Name": "برينو صغير (علبة)",
+        "Name": "قاطو",
         "Description": "اكتب 48 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "برينو صغير (علبة)",
+            "MarketName": "عام - 48ع / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 445,
             "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "ماكسن إكس آل 15ق - 20ع / قب",
+            "SizeName": "",
+            "Price": 179.5,
+            "Unit": "اكتب 20 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
