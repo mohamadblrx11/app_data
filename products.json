@@ -11909,13 +11909,13 @@
         ]
       },
       {
-        "Name": "قداحة شخصية (وحدة)",
+        "Name": "قداحة شخصية",
         "Description": "اختر النوع",
         "Variations": [
           {
-            "MarketName": "قداحة شخصية عجلة (اكتب 50 ومضاعفاتها بالكمية)",
+            "MarketName": "عجلة - 50ق / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 26.7,
             "Unit": "قداحة",
             "ImagePath": "",
             "IsAvailable": true
