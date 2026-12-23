@@ -12357,10 +12357,10 @@
         "Description": "اكتب 12 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "نشاف عادي (وحدة)",
+            "MarketName": "00 ق / قب",
             "SizeName": "",
-            "Price": 0,
-            "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "Price": 64,
+            "Unit": "اكتب 00 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
