@@ -12595,14 +12595,30 @@
         ]
       },
       {
-        "Name": "مشروب حيوي تيانتي (قارورة)",
-        "Description": "اكتب 12 ومضاعفاتها بالكمية",
+        "Name": "مشروبات غازية",
+        "Description": "حدد الكمية المطلوبة بعد اختيار النوع",
         "Variations": [
           {
-            "MarketName": "مشروب حيوي تيانتي (قارورة)",
+            "MarketName": "حيوي تيانتي",
             "SizeName": "",
             "Price": 0,
             "Unit": "اكتب 12 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "1ل زعيم",
+            "SizeName": "",
+            "Price": 54.5,
+            "Unit": "قارورة / اكتب 06 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "2ل زعيم",
+            "SizeName": "",
+            "Price": 85,
+            "Unit": "قارورة / اكتب 06 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
