@@ -9683,9 +9683,17 @@
             "IsAvailable": true
           },
           {
+            "MarketName": "طماطم ريكامار / قب",
+            "SizeName": "",
+            "Price": 115,
+            "Unit": "اكتب 03 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
             "MarketName": "زيت ريكامار / قب",
             "SizeName": "",
-            "Price": 116.5,
+            "Price": 115,
             "Unit": "اكتب 03 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
