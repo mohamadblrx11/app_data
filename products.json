@@ -9707,13 +9707,13 @@
         ]
       },
       {
-        "Name": "تونة طماطم ريكامار (علبة)",
+        "Name": "تونة ريكامار",
         "Description": "اكتب 03 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "تونة طماطم ريكامار (علبة)",
+            "MarketName": "طماطم - 3ع / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 115,
             "Unit": "اكتب 03 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
