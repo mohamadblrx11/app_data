@@ -10067,14 +10067,30 @@
         ]
       },
       {
-        "Name": "جمبو دجاح مكعب",
+        "Name": "جمبو",
         "Description": "اكتب 48 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "48-ح",
+            "MarketName": "مكعب دجاج 48م / قب",
             "SizeName": "",
-            "Price": 12.61,
+            "Price": 12.5,
             "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "مكعب خروف - 48م / قب",
+            "SizeName": "",
+            "Price": 12.5,
+            "Unit": "اكتب 48 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "أكياس دجاح - 30ك / قب",
+            "SizeName": "",
+            "Price": 8.84,
+            "Unit": "اكتب 30 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
           }
