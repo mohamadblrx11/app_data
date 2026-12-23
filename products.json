@@ -12339,13 +12339,13 @@
         ]
       },
       {
-        "Name": "منشفة غبار (وحدة)",
+        "Name": "منشفة غبار",
         "Description": "اكتب 25 ومضاعفاتها بالكمية",
         "Variations": [
           {
-            "MarketName": "منشفة غبار (وحدة)",
+            "MarketName": "12و / قب",
             "SizeName": "",
-            "Price": 0,
+            "Price": 18.5,
             "Unit": "اكتب 25 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
