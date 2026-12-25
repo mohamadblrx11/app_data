@@ -5958,6 +5958,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "الشكولاطة بأنواعها",
+        "Description": "حدد النوع والذوق مع الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "شوكومي",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
