@@ -5936,6 +5936,28 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "البسكويت والمادلين بأنواعه",
+        "Description": "حدد النوع والذوق مع الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "مادلين الشروق",
+            "SizeName": "",
+            "Price": 45,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "مادلين الشروق عائلي",
+            "SizeName": "",
+            "Price": 115,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
