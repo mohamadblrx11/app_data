@@ -13741,6 +13741,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر (5كغ)",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 455,
+            "Unit": "عبوة 5كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
