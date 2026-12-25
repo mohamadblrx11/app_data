@@ -5908,6 +5908,20 @@
             "Stock": 0
           }
         ]
+      },
+      {
+        "Name": "مشروبات",
+        "Description": "حدد النوع والذوق مع الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "ماء 6ل",
+            "SizeName": "",
+            "Price": 115,
+            "Unit": "دلو 6ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
