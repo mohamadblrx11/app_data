@@ -3837,6 +3837,22 @@
             "Unit": "قارورة 1ل",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "شريعة 2ل المتاح",
+            "SizeName": "",
+            "Price": 105,
+            "Unit": "قارورة 2ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          },
+          {
+            "MarketName": "شريعة 2ل أورنجينا حبيبات",
+            "SizeName": "",
+            "Price": 155,
+            "Unit": "قارورة 2ل",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
