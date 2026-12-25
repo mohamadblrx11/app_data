@@ -5922,6 +5922,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "مشروبات غازية",
+        "Description": "حدد النوع والذوق مع الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "زعيم 2ل",
+            "SizeName": "",
+            "Price": 90,
+            "Unit": "قارورة 2ل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
