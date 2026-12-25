@@ -13783,6 +13783,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "شمبوان 300 مل فينوس كوفيكس",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 120,
+            "Unit": "قارورة 300ملل",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
