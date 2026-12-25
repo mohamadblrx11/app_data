@@ -13727,6 +13727,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "سكر (2كغ)",
+        "Description": "اكتب 6 ومضاعفاتها بالكمية",
+        "Variations": [
+          {
+            "MarketName": "6ع / عام",
+            "SizeName": "",
+            "Price": 180,
+            "Unit": "عبوة 2كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
