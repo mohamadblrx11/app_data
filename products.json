@@ -13755,6 +13755,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "فرينة سوسيمي (10كغ)",
+        "Description": "حدد الكمية المطلوبة",
+        "Variations": [
+          {
+            "MarketName": "عام",
+            "SizeName": "",
+            "Price": 630,
+            "Unit": "كيس 10 كغ",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
