@@ -5972,6 +5972,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "الحلوى بأنواعها",
+        "Description": "",
+        "Variations": [
+          {
+            "MarketName": "1",
+            "SizeName": "",
+            "Price": 0,
+            "Unit": "",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
