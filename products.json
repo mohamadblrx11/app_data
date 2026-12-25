@@ -13713,6 +13713,20 @@
             "IsAvailable": true
           }
         ]
+      },
+      {
+        "Name": "صابون مسحوق للغسيل ازيس 750غ ليمون",
+        "Description": "",
+        "Variations": [
+          {
+            "MarketName": "12ع / عام",
+            "SizeName": "",
+            "Price": 235,
+            "Unit": "عبوة",
+            "ImagePath": "",
+            "IsAvailable": true
+          }
+        ]
       }
     ]
   },
