@@ -1814,8 +1814,7 @@
             "Price": 630,
             "Unit": "كيس 10 كلغ",
             "ImagePath": "",
-            "IsAvailable": false,
-            "Stock": 0
+            "IsAvailable": true
           },
           {
             "MarketName": "25كغ عام",
