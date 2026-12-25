@@ -9161,6 +9161,14 @@
             "Unit": "اكتب 10 ومضاعفاتها بالكمية",
             "ImagePath": "",
             "IsAvailable": true
+          },
+          {
+            "MarketName": "ميزان كغ - 25ك / عام",
+            "SizeName": "",
+            "Price": 250,
+            "Unit": "اكتب 25 ومضاعفاتها بالكمية",
+            "ImagePath": "",
+            "IsAvailable": true
           }
         ]
       },
